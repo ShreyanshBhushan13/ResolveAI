@@ -13,10 +13,27 @@ flowchart LR
     API -->|Grounded Prompt + Top-3 Chunks| Groq["Groq LLM (openai/gpt-oss-20b)"]
 ```
 
+## Screenshots
+
+### AI-Powered Dashboard
+![AI-Powered Dashboard](docs/screenshots/dashboard.png)
+
+### Ticket Queue & AI Copilot Drawer
+![Ticket Queue and AI Copilot](docs/screenshots/ticket-detail.png)
+
+### Knowledge Base & Smart Document Search
+![Knowledge Base](docs/screenshots/knowledge-base.png)
+
+### AI Triage Insights & Confusion Matrix
+![AI Triage Insights](docs/screenshots/ml-insights.png)
+
+### Workspace Sign-In
+![Workspace Sign-In](docs/screenshots/login.png)
+
 ## Key Features
 - **Admin-Managed RBAC (`USER`, `AGENT`, `ADMIN`):**
-  - Public self-registration is disabled (`403`); only `ADMIN` registers users, assigns roles, and can **Revoke / Restore** access in **Team & Roles**.
-  - Supports Email/Password login, optional **Google OAuth** (`POST /api/auth/google`), and **Check My Access by Email**.
+  - Public self-registration is disabled (`403`); only `ADMIN` registers users, assigns roles, and can **Revoke / Restore** or delete access in **Team & Roles**.
+  - Supports Email/Password login and optional **Google OAuth** (`POST /api/auth/google`).
 - **Role-Isolated Ticket Desk:**
   - **`USER`:** Views only their own tickets & stats, uses **Draft with AI** when creating tickets, gets **Instant AI Self-Service**, marks tickets **This Solved My Issue**, or **Reopens** them.
   - **`AGENT` / `ADMIN`:** Views the **3-Column AI Dashboard**, filters by **Department / Date / Priority / Assigned to Me**, generates **conversation-aware AI Draft Replies** & **3-Bullet Thread Summaries**, and resolves tickets in one click (**Send & Mark Resolved**).
@@ -33,24 +50,23 @@ If you run without `GEMINI_API_KEY` and `GROQ_API_KEY`:
 - **Evaluation:** Uses a single deterministic `80/20` split (`784` train / `196` test). The `100%` test accuracy reflects clean synthetic templates and demonstrates the pipeline rather than real-world noisy ticket accuracy.
 
 ## Production Hardening Notes
-- **Local Demo Defaults:** [application.yml](backend/src/main/resources/application.yml) includes a fallback `JWT_SECRET` and `ddl-auto: update` for zero-friction local startup.
-- **Production Profile:** [application-prod.yml](backend/src/main/resources/application-prod.yml) enforces `ddl-auto: validate` and requires an external `JWT_SECRET` with no fallback (recommended alongside Flyway/Liquibase migrations).
+- **Default Configuration:** [application.yml](backend/src/main/resources/application.yml) enforces `ddl-auto: validate` and requires an external `JWT_SECRET` with no fallback.
+- **Demo Profile:** [application-demo.yml](backend/src/main/resources/application-demo.yml) and `@Profile("demo")` on `DataSeeder` isolate `ddl-auto: update` and seeded demo accounts to explicit local demo runs.
 
 ## API Overview
 | Method & Path | Role | Purpose |
 | :--- | :--- | :--- |
 | `POST /api/auth/login`, `/google` | Public | Email/Password & Google ID-token login |
-| `GET /api/auth/check-access` | Public | Check whether an email has active workspace access |
 | `GET/POST /api/tickets` | Authenticated | List role-scoped tickets / create with ML auto-triage |
+| `GET /api/tickets/paged` | Authenticated | DB-level filtered & paginated ticket queue |
 | `POST /api/tickets/{id}/draft-reply` | Owner / Staff | RAG-grounded reply from ChromaDB + Groq |
 | `POST /api/tickets/{id}/summarize` | Agent / Admin | 3-bullet conversation summary |
 | `POST /api/tickets/{id}/resolve`, `/reopen` | Owner / Staff | Resolve or reopen a ticket |
-| `GET/POST/DELETE /api/knowledge/*` | Agent / Admin | Upload, search, and manage PDF runbooks |
+| `GET/POST/DELETE /api/knowledge/*` | Agent / Admin | Upload, search, retry indexing, and manage PDF runbooks |
 | `GET/POST /api/ml/*` | Authenticated | ML evaluation metrics & live prediction |
-| `GET/POST/PATCH/DELETE /api/admin/users*` | Admin | Manage users, roles, and revoke/restore access |
+| `GET/POST/PATCH/DELETE /api/admin/users*` | Admin | Manage users, roles, revoke/restore, and delete access |
 
 ## Quick Start
 1. Start Docker Desktop, then run `docker compose up -d`
-2. Copy `.env.example` to `.env` and add `GEMINI_API_KEY` + `GROQ_API_KEY`
-3. Run tests & start backend: `cd backend && mvn test && mvn spring-boot:run`
-4. Start frontend: `cd frontend && npm install && npm run dev` → **`http://localhost:5173`**
+2. Copy `.env.example` to `.env` and add `JWT_SECRET`, `GEMINI_API_KEY`, and `GROQ_API_KEY`
+3. One-command Windows startup: `.\start.ps1` (or manually: `cd backend && .\mvnw.cmd test && .\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=demo"` and `cd frontend && npm install && npm run dev`) → **`http://localhost:5173`**

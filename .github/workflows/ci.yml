@@ -34,6 +34,7 @@ jobs:
         working-directory: backend
         env:
           JWT_SECRET: ci-test-jwt-secret-key-with-at-least-32-chars
+          POSTGRES_PASSWORD: resolveai_dev_password
         run: ./mvnw -B test
 
   frontend-test-and-build:

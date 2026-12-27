@@ -10,6 +10,9 @@ spring:
     url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:resolveai}
     username: ${POSTGRES_USER:resolveai}
     password: ${POSTGRES_PASSWORD:resolveai}
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
   jpa:
     hibernate:
       ddl-auto: validate

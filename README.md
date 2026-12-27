@@ -2,6 +2,12 @@
 
 An enterprise B2B SaaS **Support & Incident Triage Platform** built **100% in Java 21 + React (zero Python)**, combining **Spring Boot 3**, **PostgreSQL 16**, **ChromaDB**, **Java Smile ML**, **Gemini Embeddings**, **Groq LLM**, and **Tailwind CSS**.
 
+## Live Demo
+- **Live App (Vercel):** https://resolveai-frontend-mu.vercel.app
+- **Backend API (Render Docker):** https://resolveai-backend-stjf.onrender.com/api/health *(free tier wakes in ~30–50s after inactivity)*
+- **Database:** Neon PostgreSQL 16 (lifetime-free tier)
+- **Demo Accounts:** `admin@resolveai.io`, `agent@resolveai.io`, `user@resolveai.io` (password: `password123`), or click **Demo Access** / **Sign in with Google** on the login screen.
+
 ## Architecture
 
 ```mermaid

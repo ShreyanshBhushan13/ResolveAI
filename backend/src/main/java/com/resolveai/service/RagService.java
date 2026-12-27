@@ -68,23 +68,24 @@ public class RagService {
         doc.setExtractedText(extractedText);
         doc = docRepository.save(doc);
 
-        return indexChunks(doc, chunks);
+        return indexChunks(doc, chunks, uploader.getName());
     }
 
     public KnowledgeDocResponse retryIndexing(Long docId) {
-        KnowledgeDocument doc = docRepository.findById(docId)
+        KnowledgeDocument doc = docRepository.findWithUploaderById(docId)
                 .orElseThrow(() -> new IllegalArgumentException("Document not found: " + docId));
         if (doc.getExtractedText() == null || doc.getExtractedText().isBlank()) {
             throw new IllegalStateException("Original PDF text is not available for retry. Please delete and re-upload.");
         }
+        String uploaderName = doc.getUploadedBy() != null ? doc.getUploadedBy().getName() : "Admin";
         List<String> chunks = textChunker.chunk(doc.getExtractedText());
         doc.setIndexingStatus(IndexingStatus.PENDING);
         doc.setIndexingError(null);
         doc = docRepository.save(doc);
-        return indexChunks(doc, chunks);
+        return indexChunks(doc, chunks, uploaderName);
     }
 
-    private KnowledgeDocResponse indexChunks(KnowledgeDocument doc, List<String> chunks) {
+    private KnowledgeDocResponse indexChunks(KnowledgeDocument doc, List<String> chunks, String uploaderName) {
         try {
             List<List<Double>> embeddings = new ArrayList<>();
             for (String chunk : chunks) {
@@ -100,16 +101,16 @@ public class RagService {
             doc.setIndexingError(msg.length() > 450 ? msg.substring(0, 450) : msg);
         }
         doc = docRepository.save(doc);
-        return toDocResponse(doc);
+        return toDocResponse(doc, uploaderName);
     }
 
-    private KnowledgeDocResponse toDocResponse(KnowledgeDocument d) {
+    private KnowledgeDocResponse toDocResponse(KnowledgeDocument d, String uploaderName) {
         return new KnowledgeDocResponse(
                 d.getId(),
                 d.getFilename(),
                 d.getChunkCount(),
                 d.getFileSizeBytes(),
-                d.getUploadedBy().getName(),
+                uploaderName,
                 d.getUploadedAt(),
                 d.getIndexingStatus(),
                 d.getIndexingError()
@@ -248,7 +249,7 @@ public class RagService {
     @Transactional(readOnly = true)
     public List<KnowledgeDocResponse> listDocuments() {
         return docRepository.findAllByOrderByUploadedAtDesc().stream()
-                .map(this::toDocResponse)
+                .map(d -> toDocResponse(d, d.getUploadedBy().getName()))
                 .toList();
     }
 

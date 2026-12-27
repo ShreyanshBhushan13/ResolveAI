@@ -72,7 +72,7 @@ class RagServiceFailureTest {
         KnowledgeDocument stored = new KnowledgeDocument("runbook.pdf", 1, 100L, uploader);
         stored.setIndexingStatus(IndexingStatus.FAILED);
         stored.setExtractedText("Restart WireGuard service and flush DNS cache.");
-        when(docRepo.findById(1L)).thenReturn(Optional.of(stored));
+        when(docRepo.findWithUploaderById(1L)).thenReturn(Optional.of(stored));
         doNothing().when(chromaService).addChunks(any(), anyString(), anyList(), anyList());
 
         KnowledgeDocResponse recovered = ragService.retryIndexing(1L);

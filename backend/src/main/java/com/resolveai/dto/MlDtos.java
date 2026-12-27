@@ -15,6 +15,14 @@ public class MlDtos {
             List<String> topKeywords
     ) {}
 
+    public record ClassMetric(
+            String label,
+            int totalSamples,
+            int testSamples,
+            double precision,
+            double recall
+    ) {}
+
     public record ModelMetricsResponse(
             String algorithm,
             int totalSamples,
@@ -26,6 +34,7 @@ public class MlDtos {
             double macroPrecision,
             double macroRecall,
             List<String> categoryLabels,
-            int[][] categoryConfusionMatrix
+            int[][] categoryConfusionMatrix,
+            List<ClassMetric> perClassMetrics
     ) {}
 }

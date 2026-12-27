@@ -47,7 +47,13 @@ If you run without `GEMINI_API_KEY` and `GROQ_API_KEY`:
 
 ## ML Dataset & Evaluation Limitations
 - **Dataset:** [tickets_dataset.csv](backend/src/main/resources/data/tickets_dataset.csv) contains **980 template-generated synthetic support tickets** across 6 categories and 4 priorities.
-- **Evaluation:** Uses a single deterministic `80/20` split (`784` train / `196` test). The `100%` test accuracy reflects clean synthetic templates and demonstrates the pipeline rather than real-world noisy ticket accuracy.
+- **Vectorizer & Classifier:** `TextVectorizer` computes IDF-weighted integer term counts (`int[]`) consumed by Smile `DiscreteNaiveBayes` (`MULTINOMIAL`).
+- **Evaluation:** Uses a **stratified 80/20 split** by category (`784` train / `196` test) and reports macro & per-class precision/recall plus a confusion matrix. The `100%` test accuracy reflects clean synthetic templates rather than noisy production tickets.
+
+## Engineering Tradeoffs & Consistency
+- **Dual-Store Consistency (PostgreSQL + ChromaDB):** PDF metadata and extracted text are saved in PostgreSQL with `IndexingStatus` (`PENDING` → `INDEXED` or `FAILED` + error message). If ChromaDB indexing fails, the record is marked `FAILED` and can be retried via `POST /api/knowledge/documents/{id}/retry` without re-uploading.
+- **Pagination & Query Efficiency:** `/api/tickets/paged` uses Spring Data `JpaSpecificationExecutor` for DB-level filtering (`status`, `priority`, `category`, `assignedToMe`, `q`) and pagination (`page`, `size`), and admin user deletion uses targeted FK queries instead of loading full tables.
+- **Weak Retrieval Guardrail:** ChromaDB vector search enforces a `58%` minimum similarity threshold; if no chunks qualify, RAG declines to hallucinate and returns a grounded fallback message without calling Groq.
 
 ## Production Hardening Notes
 - **Default Configuration:** [application.yml](backend/src/main/resources/application.yml) enforces `ddl-auto: validate` and requires an external `JWT_SECRET` with no fallback.

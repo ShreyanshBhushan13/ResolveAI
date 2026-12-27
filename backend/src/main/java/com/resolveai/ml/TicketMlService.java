@@ -1,5 +1,6 @@
 package com.resolveai.ml;
 
+import com.resolveai.dto.MlDtos.ClassMetric;
 import com.resolveai.dto.MlDtos.ModelMetricsResponse;
 import com.resolveai.dto.MlDtos.TriagePrediction;
 import com.resolveai.model.TicketCategory;
@@ -35,11 +36,33 @@ public class TicketMlService {
     @PostConstruct
     public void trainAndEvaluate() {
         List<TicketRow> rows = loadDataset("data/tickets_dataset.csv");
-        Collections.shuffle(rows, new Random(42));
 
-        int splitIdx = (int) (rows.size() * 0.8);
-        List<TicketRow> trainRows = rows.subList(0, splitIdx);
-        List<TicketRow> testRows = rows.subList(splitIdx, rows.size());
+        // Stratified 80/20 split by TicketCategory so every class is proportionally represented
+        Map<TicketCategory, List<TicketRow>> byCategory = new EnumMap<>(TicketCategory.class);
+        for (TicketCategory cat : TicketCategory.values()) {
+            byCategory.put(cat, new ArrayList<>());
+        }
+        for (TicketRow row : rows) {
+            byCategory.get(row.category()).add(row);
+        }
+
+        Random rng = new Random(42);
+        List<TicketRow> trainRows = new ArrayList<>();
+        List<TicketRow> testRows = new ArrayList<>();
+        int[] totalPerClass = new int[TicketCategory.values().length];
+        int[] testPerClass = new int[TicketCategory.values().length];
+
+        for (TicketCategory cat : TicketCategory.values()) {
+            List<TicketRow> group = byCategory.get(cat);
+            Collections.shuffle(group, rng);
+            int splitIdx = (int) Math.round(group.size() * 0.8);
+            totalPerClass[cat.ordinal()] = group.size();
+            trainRows.addAll(group.subList(0, splitIdx));
+            List<TicketRow> catTest = group.subList(splitIdx, group.size());
+            testPerClass[cat.ordinal()] = catTest.size();
+            testRows.addAll(catTest);
+        }
+        Collections.shuffle(trainRows, rng);
 
         this.vectorizer = new TextVectorizer();
         this.vectorizer.fit(trainRows.stream().map(TicketRow::text).toList());
@@ -87,6 +110,8 @@ public class TicketMlService {
 
         double sumPrecision = 0.0;
         double sumRecall = 0.0;
+        List<ClassMetric> perClassMetrics = new ArrayList<>();
+        TicketCategory[] categories = TicketCategory.values();
         for (int c = 0; c < numCategories; c++) {
             int tp = confusion[c][c];
             int colSum = 0;
@@ -95,16 +120,25 @@ public class TicketMlService {
                 colSum += confusion[k][c];
                 rowSum += confusion[c][k];
             }
-            sumPrecision += colSum > 0 ? (double) tp / colSum : 0.0;
-            sumRecall += rowSum > 0 ? (double) tp / rowSum : 0.0;
+            double p = colSum > 0 ? (double) tp / colSum : 0.0;
+            double r = rowSum > 0 ? (double) tp / rowSum : 0.0;
+            sumPrecision += p;
+            sumRecall += r;
+            perClassMetrics.add(new ClassMetric(
+                    categories[c].name(),
+                    totalPerClass[c],
+                    testPerClass[c],
+                    Math.round(p * 1000.0) / 10.0,
+                    Math.round(r * 1000.0) / 10.0
+            ));
         }
         double macroPrecision = Math.round((sumPrecision / numCategories) * 1000.0) / 10.0;
         double macroRecall = Math.round((sumRecall / numCategories) * 1000.0) / 10.0;
 
-        List<String> catLabels = Arrays.stream(TicketCategory.values()).map(Enum::name).toList();
+        List<String> catLabels = Arrays.stream(categories).map(Enum::name).toList();
 
         this.metrics = new ModelMetricsResponse(
-                "Smile Multinomial Naive Bayes (TF-IDF)",
+                "Smile Multinomial Naive Bayes (IDF-weighted integer counts)",
                 rows.size(),
                 trainRows.size(),
                 testRows.size(),
@@ -114,10 +148,11 @@ public class TicketMlService {
                 macroPrecision,
                 macroRecall,
                 catLabels,
-                confusion
+                confusion,
+                perClassMetrics
         );
 
-        log.info("Smile ML trained on {} rows (80/20 split): Category Accuracy={}%, Priority Accuracy={}%, Vocab={}",
+        log.info("Smile ML trained on {} rows (stratified 80/20 split): Category Accuracy={}%, Priority Accuracy={}%, Vocab={}",
                 rows.size(), catAcc, priAcc, vocabSize);
     }
 

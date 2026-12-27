@@ -9,6 +9,7 @@ import java.util.List;
 
 public interface TicketRepository extends JpaRepository<Ticket, Long>, JpaSpecificationExecutor<Ticket> {
     List<Ticket> findByCreatedByIdOrderByUpdatedAtDesc(Long userId);
+    List<Ticket> findByAssignedToId(Long userId);
     List<Ticket> findAllByOrderByUpdatedAtDesc();
     long countByStatus(TicketStatus status);
     long countByPriority(TicketPriority priority);

@@ -117,6 +117,39 @@ class SecurityRbacTest {
         mockMvc.perform(get("/api/admin/users")
                         .header("Authorization", "Bearer " + adminToken))
                 .andExpect(status().isOk());
+
+        // Create, revoke (blocks login), restore, and delete a temporary user
+        String tempEmail = "temp-" + System.currentTimeMillis() + "@resolveai.io";
+        String createRes = mockMvc.perform(post("/api/admin/users")
+                        .header("Authorization", "Bearer " + adminToken)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(
+                                new RegisterRequest("Temp Agent", tempEmail, "password123", Role.AGENT))))
+                .andExpect(status().isOk())
+                .andReturn().getResponse().getContentAsString();
+        Long tempId = objectMapper.readTree(createRes).get("id").asLong();
+
+        mockMvc.perform(patch("/api/admin/users/" + tempId + "/status")
+                        .header("Authorization", "Bearer " + adminToken)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"active\":false}"))
+                .andExpect(status().isOk());
+
+        // Disabled account cannot log in
+        mockMvc.perform(post("/api/auth/login")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"email\":\"" + tempEmail + "\",\"password\":\"password123\"}"))
+                .andExpect(status().isForbidden());
+
+        mockMvc.perform(patch("/api/admin/users/" + tempId + "/status")
+                        .header("Authorization", "Bearer " + adminToken)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"active\":true}"))
+                .andExpect(status().isOk());
+
+        mockMvc.perform(delete("/api/admin/users/" + tempId)
+                        .header("Authorization", "Bearer " + adminToken))
+                .andExpect(status().isOk());
     }
 
     @Test

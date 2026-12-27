@@ -126,26 +126,20 @@ public class AdminController {
         }
 
         // Reassign uploaded knowledge docs, unassign tickets, and reassign replies to the Admin
-        docRepository.findAll().stream()
-                .filter(d -> d.getUploadedBy() != null && d.getUploadedBy().getId().equals(id))
-                .forEach(d -> {
-                    d.setUploadedBy(currentUser);
-                    docRepository.save(d);
-                });
+        docRepository.findByUploadedById(id).forEach(d -> {
+            d.setUploadedBy(currentUser);
+            docRepository.save(d);
+        });
 
-        ticketRepository.findAll().stream()
-                .filter(t -> t.getAssignedTo() != null && t.getAssignedTo().getId().equals(id))
-                .forEach(t -> {
-                    t.setAssignedTo(null);
-                    ticketRepository.save(t);
-                });
+        ticketRepository.findByAssignedToId(id).forEach(t -> {
+            t.setAssignedTo(null);
+            ticketRepository.save(t);
+        });
 
-        commentRepository.findAll().stream()
-                .filter(c -> c.getAuthor() != null && c.getAuthor().getId().equals(id))
-                .forEach(c -> {
-                    c.setAuthor(currentUser);
-                    commentRepository.save(c);
-                });
+        commentRepository.findByAuthorId(id).forEach(c -> {
+            c.setAuthor(currentUser);
+            commentRepository.save(c);
+        });
 
         userRepository.delete(target);
     }

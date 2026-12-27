@@ -6,4 +6,5 @@ import java.util.List;
 
 public interface KnowledgeDocumentRepository extends JpaRepository<KnowledgeDocument, Long> {
     List<KnowledgeDocument> findAllByOrderByUploadedAtDesc();
+    List<KnowledgeDocument> findByUploadedById(Long userId);
 }

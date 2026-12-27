@@ -1,9 +1,12 @@
 package com.resolveai.service;
 
+import com.resolveai.dto.RagDtos.DraftReplyResponse;
 import com.resolveai.dto.RagDtos.KnowledgeDocResponse;
+import com.resolveai.dto.RagDtos.RetrievedChunk;
 import com.resolveai.model.IndexingStatus;
 import com.resolveai.model.KnowledgeDocument;
 import com.resolveai.model.Role;
+import com.resolveai.model.Ticket;
 import com.resolveai.model.User;
 import com.resolveai.repository.KnowledgeDocumentRepository;
 import org.apache.pdfbox.pdmodel.PDDocument;
@@ -75,5 +78,55 @@ class RagServiceFailureTest {
         KnowledgeDocResponse recovered = ragService.retryIndexing(1L);
         assertEquals(IndexingStatus.INDEXED, recovered.indexingStatus());
         assertNull(recovered.indexingError());
+    }
+
+    @Test
+    void weakRetrievalDeclinesToAnswerAndNeverCallsLlm() {
+        TextChunker chunker = new TextChunker(500, 50);
+        EmbeddingService embeddingService = mock(EmbeddingService.class);
+        ChromaService chromaService = mock(ChromaService.class);
+        GroqService groqService = mock(GroqService.class);
+        KnowledgeDocumentRepository docRepo = mock(KnowledgeDocumentRepository.class);
+
+        when(embeddingService.embed(anyString())).thenReturn(List.of(0.1, 0.2, 0.3));
+        when(chromaService.query(anyList(), anyInt())).thenReturn(List.of(
+                new RetrievedChunk("Unrelated_Guide.pdf", 0, 42.5, "Unrelated content below threshold")
+        ));
+
+        RagService ragService = new RagService(chunker, embeddingService, chromaService, groqService, docRepo, 3);
+        User user = new User("Rohan", "user@resolveai.io", "hash", Role.USER);
+        Ticket ticket = new Ticket();
+        ticket.setTitle("Unknown printer error");
+        ticket.setDescription("Printer blinks orange light twice.");
+
+        DraftReplyResponse response = ragService.generateDraftReply(ticket, user);
+        assertFalse(response.grounded());
+        assertTrue(response.citations().isEmpty());
+        verifyNoInteractions(groqService);
+    }
+
+    @Test
+    void aiProviderFailurePropagatesCleanly() {
+        TextChunker chunker = new TextChunker(500, 50);
+        EmbeddingService embeddingService = mock(EmbeddingService.class);
+        ChromaService chromaService = mock(ChromaService.class);
+        GroqService groqService = mock(GroqService.class);
+        KnowledgeDocumentRepository docRepo = mock(KnowledgeDocumentRepository.class);
+
+        when(embeddingService.embed(anyString())).thenReturn(List.of(0.1, 0.2, 0.3));
+        when(chromaService.query(anyList(), anyInt())).thenReturn(List.of(
+                new RetrievedChunk("VPN_Troubleshooting_Guide.pdf", 0, 81.0, "Set PersistentKeepalive = 25")
+        ));
+        when(groqService.generateReply(anyString(), anyString()))
+                .thenThrow(new IllegalStateException("GROQ_API_KEY is not configured."));
+
+        RagService ragService = new RagService(chunker, embeddingService, chromaService, groqService, docRepo, 3);
+        User user = new User("Rohan", "user@resolveai.io", "hash", Role.USER);
+        Ticket ticket = new Ticket();
+        ticket.setTitle("VPN drops");
+        ticket.setDescription("WireGuard VPN disconnects every 5 minutes.");
+        ticket.setCreatedBy(user);
+
+        assertThrows(IllegalStateException.class, () -> ragService.generateDraftReply(ticket, user));
     }
 }

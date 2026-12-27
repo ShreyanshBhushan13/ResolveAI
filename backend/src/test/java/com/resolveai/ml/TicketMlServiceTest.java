@@ -20,6 +20,9 @@ class TicketMlServiceTest {
                 "Expected category accuracy >= 85%, got " + metrics.categoryAccuracy());
         assertTrue(metrics.priorityAccuracy() >= 80.0,
                 "Expected priority accuracy >= 80%, got " + metrics.priorityAccuracy());
+        assertNotNull(metrics.perClassMetrics());
+        assertEquals(TicketCategory.values().length, metrics.perClassMetrics().size());
+        assertTrue(metrics.perClassMetrics().stream().allMatch(m -> m.testSamples() > 0));
 
         var vpnPred = ml.predict(
                 "VPN keeps disconnecting every 5 minutes",

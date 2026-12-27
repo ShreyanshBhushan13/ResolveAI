@@ -5,6 +5,7 @@ An enterprise B2B SaaS **Support & Incident Triage Platform** built **100% in Ja
 ## Live Demo
 - **Live App (Vercel):** https://resolveai-frontend-mu.vercel.app
 - **Backend API (Render Docker):** https://resolveai-backend-stjf.onrender.com/api/health *(free tier wakes in ~30–50s after inactivity)*
+- **Database (TiDB Cloud Serverless):** Lifetime-free MySQL-compatible cluster (`resolveai`)
 - **Demo Accounts:** `admin@resolveai.io`, `agent@resolveai.io`, `user@resolveai.io` (password: `password123`), or click **Demo Access** / **Sign in with Google** on the login screen.
 
 ## Architecture

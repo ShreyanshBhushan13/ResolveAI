@@ -1,0 +1,56 @@
+# ResolveAI — Intelligent Support & Incident Triage Platform
+
+An enterprise B2B SaaS **Support & Incident Triage Platform** built **100% in Java 21 + React (zero Python)**, combining **Spring Boot 3**, **PostgreSQL 16**, **ChromaDB**, **Java Smile ML**, **Gemini Embeddings**, **Groq LLM**, and **Tailwind CSS**.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    UI["React + Tailwind UI (:5173)"] -->|JWT REST API| API["Spring Boot 3 (:8080)"]
+    API -->|Users, Tickets, Comments| PG["PostgreSQL 16 (:5432)"]
+    API -->|Auto-Triage <5ms| ML["Java Smile ML (TF-IDF + Naive Bayes)"]
+    API -->|Chunk Overlap + Gemini Embeddings| Chroma["ChromaDB (:8000)"]
+    API -->|Grounded Prompt + Top-3 Chunks| Groq["Groq LLM (openai/gpt-oss-20b)"]
+```
+
+## Key Features
+- **Admin-Managed RBAC (`USER`, `AGENT`, `ADMIN`):**
+  - Public self-registration is disabled (`403`); only `ADMIN` registers users, assigns roles, and can **Revoke / Restore** access in **Team & Roles**.
+  - Supports Email/Password login, optional **Google OAuth** (`POST /api/auth/google`), and **Check My Access by Email**.
+- **Role-Isolated Ticket Desk:**
+  - **`USER`:** Views only their own tickets & stats, uses **Draft with AI** when creating tickets, gets **Instant AI Self-Service**, marks tickets **This Solved My Issue**, or **Reopens** them.
+  - **`AGENT` / `ADMIN`:** Views the **3-Column AI Dashboard**, filters by **Department / Date / Priority / Assigned to Me**, generates **conversation-aware AI Draft Replies** & **3-Bullet Thread Summaries**, and resolves tickets in one click (**Send & Mark Resolved**).
+- **ChromaDB Vector Knowledge Base:** PDF ingestion (`Apache PDFBox`), overlapping chunking (`600` chars / `100` overlap), **Gemini Embeddings**, `58%` minimum similarity threshold, and **Smart Document Search**.
+- **Java Smile ML Auto-Triage:** Pure-Java `DiscreteNaiveBayes` (`MULTINOMIAL`) with custom TF-IDF vectorizer and **Top-3 Keyword Explainability**.
+
+## What Works Without External AI Keys
+If you run without `GEMINI_API_KEY` and `GROQ_API_KEY`:
+- **Works 100%:** Login/RBAC, Team & Roles (Grant/Revoke), Ticket Creation & Updates, **Java Smile ML Auto-Triage**, Department/Date Filters, Notification Bell, and Dashboard Analytics.
+- **Requires API Keys:** PDF Knowledge Base indexing/search (`GEMINI_API_KEY`), AI Draft Replies, Thread Summaries, and Ticket Description Assist (`GROQ_API_KEY`).
+
+## ML Dataset & Evaluation Limitations
+- **Dataset:** [tickets_dataset.csv](backend/src/main/resources/data/tickets_dataset.csv) contains **980 template-generated synthetic support tickets** across 6 categories and 4 priorities.
+- **Evaluation:** Uses a single deterministic `80/20` split (`784` train / `196` test). The `100%` test accuracy reflects clean synthetic templates and demonstrates the pipeline rather than real-world noisy ticket accuracy.
+
+## Production Hardening Notes
+- **Local Demo Defaults:** [application.yml](backend/src/main/resources/application.yml) includes a fallback `JWT_SECRET` and `ddl-auto: update` for zero-friction local startup.
+- **Production Profile:** [application-prod.yml](backend/src/main/resources/application-prod.yml) enforces `ddl-auto: validate` and requires an external `JWT_SECRET` with no fallback (recommended alongside Flyway/Liquibase migrations).
+
+## API Overview
+| Method & Path | Role | Purpose |
+| :--- | :--- | :--- |
+| `POST /api/auth/login`, `/google` | Public | Email/Password & Google ID-token login |
+| `GET /api/auth/check-access` | Public | Check whether an email has active workspace access |
+| `GET/POST /api/tickets` | Authenticated | List role-scoped tickets / create with ML auto-triage |
+| `POST /api/tickets/{id}/draft-reply` | Owner / Staff | RAG-grounded reply from ChromaDB + Groq |
+| `POST /api/tickets/{id}/summarize` | Agent / Admin | 3-bullet conversation summary |
+| `POST /api/tickets/{id}/resolve`, `/reopen` | Owner / Staff | Resolve or reopen a ticket |
+| `GET/POST/DELETE /api/knowledge/*` | Agent / Admin | Upload, search, and manage PDF runbooks |
+| `GET/POST /api/ml/*` | Authenticated | ML evaluation metrics & live prediction |
+| `GET/POST/PATCH/DELETE /api/admin/users*` | Admin | Manage users, roles, and revoke/restore access |
+
+## Quick Start
+1. Start Docker Desktop, then run `docker compose up -d`
+2. Copy `.env.example` to `.env` and add `GEMINI_API_KEY` + `GROQ_API_KEY`
+3. Run tests & start backend: `cd backend && mvn test && mvn spring-boot:run`
+4. Start frontend: `cd frontend && npm install && npm run dev` → **`http://localhost:5173`**

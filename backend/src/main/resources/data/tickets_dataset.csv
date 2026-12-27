@@ -1,0 +1,981 @@
+﻿text,category,priority
+VPN keeps disconnecting every 5 minutes with DNS timeout error,NETWORK,CRITICAL
+Corporate WireGuard VPN tunnel drops on Windows 11 after sleep,NETWORK,HIGH
+Cannot reach internal staging server over office WiFi or VPN,NETWORK,HIGH
+Slow packet loss and high latency on branch office firewall gateway,NETWORK,MEDIUM
+SSL certificate warning when connecting to internal proxy server,NETWORK,MEDIUM
+Requesting static IP whitelist for external partner SFTP connection,NETWORK,LOW
+SSO login throws 403 Forbidden immediately after Okta password reset,ACCESS,HIGH
+Account locked out after MFA token failed three times in a row,ACCESS,CRITICAL
+Need admin role permissions granted for production analytics workspace,ACCESS,MEDIUM
+New hire onboarding account cannot sign in to corporate email portal,ACCESS,HIGH
+OAuth token expires every 10 minutes forcing repeated re-authentication,ACCESS,MEDIUM
+Please revoke access for former contractor account from GitHub org,ACCESS,LOW
+Production API latency spike 500 error on /api/v2/reports endpoint,INFRASTRUCTURE,CRITICAL
+Kubernetes pod crashing with OutOfMemoryError on worker node 3,INFRASTRUCTURE,CRITICAL
+PostgreSQL database CPU at 95 percent causing connection pool timeout,INFRASTRUCTURE,HIGH
+Docker container fails healthcheck after latest CI/CD deployment,INFRASTRUCTURE,HIGH
+Disk usage alert 85 percent full on log aggregation volume,INFRASTRUCTURE,MEDIUM
+Need staging environment scaled down overnight to save cloud cost,INFRASTRUCTURE,LOW
+Invoice PDF export shows duplicate CGST tax line item in summary,BILLING,MEDIUM
+Customer charged twice on credit card for monthly SaaS subscription,BILLING,CRITICAL
+Payment gateway webhook failed to mark enterprise invoice as paid,BILLING,HIGH
+Need updated GSTIN number added to our quarterly billing receipt,BILLING,LOW
+Refund request for accidental annual plan renewal processed today,BILLING,HIGH
+Downloadable CSV billing statement missing currency symbol column,BILLING,LOW
+Application crashes with NullPointerException when uploading empty CSV,BUG,HIGH
+Dashboard chart fails to render when date filter spans across year,BUG,MEDIUM
+Export button freezes browser tab on tables with over 1000 rows,BUG,HIGH
+Dark mode toggle resets back to light theme after page refresh,BUG,LOW
+Notification bell badge count does not clear after reading alerts,BUG,LOW
+Search bar ignores special characters when filtering ticket titles,BUG,MEDIUM
+How do I update my profile display name and notification preferences,GENERAL,LOW
+Question about upcoming holiday support hours and SLA coverage,GENERAL,LOW
+Requesting product documentation PDF for new team members,GENERAL,LOW
+Can we schedule a 15 minute walkthrough of the reporting dashboard,GENERAL,MEDIUM
+Feedback on keyboard shortcuts and accessibility in ticket table,GENERAL,LOW
+VPN keeps disconnecting every 5 minutes with DNS timeout error Affecting multiple users.,NETWORK,CRITICAL
+Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Affecting multiple users.,NETWORK,HIGH
+Cannot reach internal staging server over office WiFi or VPN Affecting multiple users.,NETWORK,HIGH
+Slow packet loss and high latency on branch office firewall gateway Affecting multiple users.,NETWORK,MEDIUM
+SSL certificate warning when connecting to internal proxy server Affecting multiple users.,NETWORK,MEDIUM
+Requesting static IP whitelist for external partner SFTP connection Affecting multiple users.,NETWORK,LOW
+SSO login throws 403 Forbidden immediately after Okta password reset Affecting multiple users.,ACCESS,HIGH
+Account locked out after MFA token failed three times in a row Affecting multiple users.,ACCESS,CRITICAL
+Need admin role permissions granted for production analytics workspace Affecting multiple users.,ACCESS,MEDIUM
+New hire onboarding account cannot sign in to corporate email portal Affecting multiple users.,ACCESS,HIGH
+OAuth token expires every 10 minutes forcing repeated re-authentication Affecting multiple users.,ACCESS,MEDIUM
+Please revoke access for former contractor account from GitHub org Affecting multiple users.,ACCESS,LOW
+Production API latency spike 500 error on /api/v2/reports endpoint Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Kubernetes pod crashing with OutOfMemoryError on worker node 3 Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+PostgreSQL database CPU at 95 percent causing connection pool timeout Affecting multiple users.,INFRASTRUCTURE,HIGH
+Docker container fails healthcheck after latest CI/CD deployment Affecting multiple users.,INFRASTRUCTURE,HIGH
+Disk usage alert 85 percent full on log aggregation volume Affecting multiple users.,INFRASTRUCTURE,MEDIUM
+Need staging environment scaled down overnight to save cloud cost Affecting multiple users.,INFRASTRUCTURE,LOW
+Invoice PDF export shows duplicate CGST tax line item in summary Affecting multiple users.,BILLING,MEDIUM
+Customer charged twice on credit card for monthly SaaS subscription Affecting multiple users.,BILLING,CRITICAL
+Payment gateway webhook failed to mark enterprise invoice as paid Affecting multiple users.,BILLING,HIGH
+Need updated GSTIN number added to our quarterly billing receipt Affecting multiple users.,BILLING,LOW
+Refund request for accidental annual plan renewal processed today Affecting multiple users.,BILLING,HIGH
+Downloadable CSV billing statement missing currency symbol column Affecting multiple users.,BILLING,LOW
+Application crashes with NullPointerException when uploading empty CSV Affecting multiple users.,BUG,HIGH
+Dashboard chart fails to render when date filter spans across year Affecting multiple users.,BUG,MEDIUM
+Export button freezes browser tab on tables with over 1000 rows Affecting multiple users.,BUG,HIGH
+Dark mode toggle resets back to light theme after page refresh Affecting multiple users.,BUG,LOW
+Notification bell badge count does not clear after reading alerts Affecting multiple users.,BUG,LOW
+Search bar ignores special characters when filtering ticket titles Affecting multiple users.,BUG,MEDIUM
+How do I update my profile display name and notification preferences Affecting multiple users.,GENERAL,LOW
+Question about upcoming holiday support hours and SLA coverage Affecting multiple users.,GENERAL,LOW
+Requesting product documentation PDF for new team members Affecting multiple users.,GENERAL,LOW
+Can we schedule a 15 minute walkthrough of the reporting dashboard Affecting multiple users.,GENERAL,MEDIUM
+Feedback on keyboard shortcuts and accessibility in ticket table Affecting multiple users.,GENERAL,LOW
+VPN keeps disconnecting every 5 minutes with DNS timeout error Reproducible on Chrome.,NETWORK,CRITICAL
+Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Reproducible on Chrome.,NETWORK,HIGH
+Cannot reach internal staging server over office WiFi or VPN Reproducible on Chrome.,NETWORK,HIGH
+Slow packet loss and high latency on branch office firewall gateway Reproducible on Chrome.,NETWORK,MEDIUM
+SSL certificate warning when connecting to internal proxy server Reproducible on Chrome.,NETWORK,MEDIUM
+Requesting static IP whitelist for external partner SFTP connection Reproducible on Chrome.,NETWORK,LOW
+SSO login throws 403 Forbidden immediately after Okta password reset Reproducible on Chrome.,ACCESS,HIGH
+Account locked out after MFA token failed three times in a row Reproducible on Chrome.,ACCESS,CRITICAL
+Need admin role permissions granted for production analytics workspace Reproducible on Chrome.,ACCESS,MEDIUM
+New hire onboarding account cannot sign in to corporate email portal Reproducible on Chrome.,ACCESS,HIGH
+OAuth token expires every 10 minutes forcing repeated re-authentication Reproducible on Chrome.,ACCESS,MEDIUM
+Please revoke access for former contractor account from GitHub org Reproducible on Chrome.,ACCESS,LOW
+Production API latency spike 500 error on /api/v2/reports endpoint Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Kubernetes pod crashing with OutOfMemoryError on worker node 3 Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+PostgreSQL database CPU at 95 percent causing connection pool timeout Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Docker container fails healthcheck after latest CI/CD deployment Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Disk usage alert 85 percent full on log aggregation volume Reproducible on Chrome.,INFRASTRUCTURE,MEDIUM
+Need staging environment scaled down overnight to save cloud cost Reproducible on Chrome.,INFRASTRUCTURE,LOW
+Invoice PDF export shows duplicate CGST tax line item in summary Reproducible on Chrome.,BILLING,MEDIUM
+Customer charged twice on credit card for monthly SaaS subscription Reproducible on Chrome.,BILLING,CRITICAL
+Payment gateway webhook failed to mark enterprise invoice as paid Reproducible on Chrome.,BILLING,HIGH
+Need updated GSTIN number added to our quarterly billing receipt Reproducible on Chrome.,BILLING,LOW
+Refund request for accidental annual plan renewal processed today Reproducible on Chrome.,BILLING,HIGH
+Downloadable CSV billing statement missing currency symbol column Reproducible on Chrome.,BILLING,LOW
+Application crashes with NullPointerException when uploading empty CSV Reproducible on Chrome.,BUG,HIGH
+Dashboard chart fails to render when date filter spans across year Reproducible on Chrome.,BUG,MEDIUM
+Export button freezes browser tab on tables with over 1000 rows Reproducible on Chrome.,BUG,HIGH
+Dark mode toggle resets back to light theme after page refresh Reproducible on Chrome.,BUG,LOW
+Notification bell badge count does not clear after reading alerts Reproducible on Chrome.,BUG,LOW
+Search bar ignores special characters when filtering ticket titles Reproducible on Chrome.,BUG,MEDIUM
+How do I update my profile display name and notification preferences Reproducible on Chrome.,GENERAL,LOW
+Question about upcoming holiday support hours and SLA coverage Reproducible on Chrome.,GENERAL,LOW
+Requesting product documentation PDF for new team members Reproducible on Chrome.,GENERAL,LOW
+Can we schedule a 15 minute walkthrough of the reporting dashboard Reproducible on Chrome.,GENERAL,MEDIUM
+Feedback on keyboard shortcuts and accessibility in ticket table Reproducible on Chrome.,GENERAL,LOW
+VPN keeps disconnecting every 5 minutes with DNS timeout error Client demo soon.,NETWORK,CRITICAL
+Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Client demo soon.,NETWORK,HIGH
+Cannot reach internal staging server over office WiFi or VPN Client demo soon.,NETWORK,HIGH
+Slow packet loss and high latency on branch office firewall gateway Client demo soon.,NETWORK,MEDIUM
+SSL certificate warning when connecting to internal proxy server Client demo soon.,NETWORK,MEDIUM
+Requesting static IP whitelist for external partner SFTP connection Client demo soon.,NETWORK,LOW
+SSO login throws 403 Forbidden immediately after Okta password reset Client demo soon.,ACCESS,HIGH
+Account locked out after MFA token failed three times in a row Client demo soon.,ACCESS,CRITICAL
+Need admin role permissions granted for production analytics workspace Client demo soon.,ACCESS,MEDIUM
+New hire onboarding account cannot sign in to corporate email portal Client demo soon.,ACCESS,HIGH
+OAuth token expires every 10 minutes forcing repeated re-authentication Client demo soon.,ACCESS,MEDIUM
+Please revoke access for former contractor account from GitHub org Client demo soon.,ACCESS,LOW
+Production API latency spike 500 error on /api/v2/reports endpoint Client demo soon.,INFRASTRUCTURE,CRITICAL
+Kubernetes pod crashing with OutOfMemoryError on worker node 3 Client demo soon.,INFRASTRUCTURE,CRITICAL
+PostgreSQL database CPU at 95 percent causing connection pool timeout Client demo soon.,INFRASTRUCTURE,HIGH
+Docker container fails healthcheck after latest CI/CD deployment Client demo soon.,INFRASTRUCTURE,HIGH
+Disk usage alert 85 percent full on log aggregation volume Client demo soon.,INFRASTRUCTURE,MEDIUM
+Need staging environment scaled down overnight to save cloud cost Client demo soon.,INFRASTRUCTURE,LOW
+Invoice PDF export shows duplicate CGST tax line item in summary Client demo soon.,BILLING,MEDIUM
+Customer charged twice on credit card for monthly SaaS subscription Client demo soon.,BILLING,CRITICAL
+Payment gateway webhook failed to mark enterprise invoice as paid Client demo soon.,BILLING,HIGH
+Need updated GSTIN number added to our quarterly billing receipt Client demo soon.,BILLING,LOW
+Refund request for accidental annual plan renewal processed today Client demo soon.,BILLING,HIGH
+Downloadable CSV billing statement missing currency symbol column Client demo soon.,BILLING,LOW
+Application crashes with NullPointerException when uploading empty CSV Client demo soon.,BUG,HIGH
+Dashboard chart fails to render when date filter spans across year Client demo soon.,BUG,MEDIUM
+Export button freezes browser tab on tables with over 1000 rows Client demo soon.,BUG,HIGH
+Dark mode toggle resets back to light theme after page refresh Client demo soon.,BUG,LOW
+Notification bell badge count does not clear after reading alerts Client demo soon.,BUG,LOW
+Search bar ignores special characters when filtering ticket titles Client demo soon.,BUG,MEDIUM
+How do I update my profile display name and notification preferences Client demo soon.,GENERAL,LOW
+Question about upcoming holiday support hours and SLA coverage Client demo soon.,GENERAL,LOW
+Requesting product documentation PDF for new team members Client demo soon.,GENERAL,LOW
+Can we schedule a 15 minute walkthrough of the reporting dashboard Client demo soon.,GENERAL,MEDIUM
+Feedback on keyboard shortcuts and accessibility in ticket table Client demo soon.,GENERAL,LOW
+Urgent: VPN keeps disconnecting every 5 minutes with DNS timeout error Please assist ASAP.,NETWORK,CRITICAL
+Urgent: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Please assist ASAP.,NETWORK,HIGH
+Urgent: Cannot reach internal staging server over office WiFi or VPN Please assist ASAP.,NETWORK,HIGH
+Urgent: Slow packet loss and high latency on branch office firewall gateway Please assist ASAP.,NETWORK,MEDIUM
+Urgent: SSL certificate warning when connecting to internal proxy server Please assist ASAP.,NETWORK,MEDIUM
+Urgent: Requesting static IP whitelist for external partner SFTP connection Please assist ASAP.,NETWORK,LOW
+Urgent: SSO login throws 403 Forbidden immediately after Okta password reset Please assist ASAP.,ACCESS,HIGH
+Urgent: Account locked out after MFA token failed three times in a row Please assist ASAP.,ACCESS,CRITICAL
+Urgent: Need admin role permissions granted for production analytics workspace Please assist ASAP.,ACCESS,MEDIUM
+Urgent: New hire onboarding account cannot sign in to corporate email portal Please assist ASAP.,ACCESS,HIGH
+Urgent: OAuth token expires every 10 minutes forcing repeated re-authentication Please assist ASAP.,ACCESS,MEDIUM
+Urgent: Please revoke access for former contractor account from GitHub org Please assist ASAP.,ACCESS,LOW
+Urgent: Production API latency spike 500 error on /api/v2/reports endpoint Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Urgent: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Urgent: PostgreSQL database CPU at 95 percent causing connection pool timeout Please assist ASAP.,INFRASTRUCTURE,HIGH
+Urgent: Docker container fails healthcheck after latest CI/CD deployment Please assist ASAP.,INFRASTRUCTURE,HIGH
+Urgent: Disk usage alert 85 percent full on log aggregation volume Please assist ASAP.,INFRASTRUCTURE,MEDIUM
+Urgent: Need staging environment scaled down overnight to save cloud cost Please assist ASAP.,INFRASTRUCTURE,LOW
+Urgent: Invoice PDF export shows duplicate CGST tax line item in summary Please assist ASAP.,BILLING,MEDIUM
+Urgent: Customer charged twice on credit card for monthly SaaS subscription Please assist ASAP.,BILLING,CRITICAL
+Urgent: Payment gateway webhook failed to mark enterprise invoice as paid Please assist ASAP.,BILLING,HIGH
+Urgent: Need updated GSTIN number added to our quarterly billing receipt Please assist ASAP.,BILLING,LOW
+Urgent: Refund request for accidental annual plan renewal processed today Please assist ASAP.,BILLING,HIGH
+Urgent: Downloadable CSV billing statement missing currency symbol column Please assist ASAP.,BILLING,LOW
+Urgent: Application crashes with NullPointerException when uploading empty CSV Please assist ASAP.,BUG,HIGH
+Urgent: Dashboard chart fails to render when date filter spans across year Please assist ASAP.,BUG,MEDIUM
+Urgent: Export button freezes browser tab on tables with over 1000 rows Please assist ASAP.,BUG,HIGH
+Urgent: Dark mode toggle resets back to light theme after page refresh Please assist ASAP.,BUG,LOW
+Urgent: Notification bell badge count does not clear after reading alerts Please assist ASAP.,BUG,LOW
+Urgent: Search bar ignores special characters when filtering ticket titles Please assist ASAP.,BUG,MEDIUM
+Urgent: How do I update my profile display name and notification preferences Please assist ASAP.,GENERAL,LOW
+Urgent: Question about upcoming holiday support hours and SLA coverage Please assist ASAP.,GENERAL,LOW
+Urgent: Requesting product documentation PDF for new team members Please assist ASAP.,GENERAL,LOW
+Urgent: Can we schedule a 15 minute walkthrough of the reporting dashboard Please assist ASAP.,GENERAL,MEDIUM
+Urgent: Feedback on keyboard shortcuts and accessibility in ticket table Please assist ASAP.,GENERAL,LOW
+Urgent: VPN keeps disconnecting every 5 minutes with DNS timeout error Started after today update.,NETWORK,CRITICAL
+Urgent: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Started after today update.,NETWORK,HIGH
+Urgent: Cannot reach internal staging server over office WiFi or VPN Started after today update.,NETWORK,HIGH
+Urgent: Slow packet loss and high latency on branch office firewall gateway Started after today update.,NETWORK,MEDIUM
+Urgent: SSL certificate warning when connecting to internal proxy server Started after today update.,NETWORK,MEDIUM
+Urgent: Requesting static IP whitelist for external partner SFTP connection Started after today update.,NETWORK,LOW
+Urgent: SSO login throws 403 Forbidden immediately after Okta password reset Started after today update.,ACCESS,HIGH
+Urgent: Account locked out after MFA token failed three times in a row Started after today update.,ACCESS,CRITICAL
+Urgent: Need admin role permissions granted for production analytics workspace Started after today update.,ACCESS,MEDIUM
+Urgent: New hire onboarding account cannot sign in to corporate email portal Started after today update.,ACCESS,HIGH
+Urgent: OAuth token expires every 10 minutes forcing repeated re-authentication Started after today update.,ACCESS,MEDIUM
+Urgent: Please revoke access for former contractor account from GitHub org Started after today update.,ACCESS,LOW
+Urgent: Production API latency spike 500 error on /api/v2/reports endpoint Started after today update.,INFRASTRUCTURE,CRITICAL
+Urgent: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Started after today update.,INFRASTRUCTURE,CRITICAL
+Urgent: PostgreSQL database CPU at 95 percent causing connection pool timeout Started after today update.,INFRASTRUCTURE,HIGH
+Urgent: Docker container fails healthcheck after latest CI/CD deployment Started after today update.,INFRASTRUCTURE,HIGH
+Urgent: Disk usage alert 85 percent full on log aggregation volume Started after today update.,INFRASTRUCTURE,MEDIUM
+Urgent: Need staging environment scaled down overnight to save cloud cost Started after today update.,INFRASTRUCTURE,LOW
+Urgent: Invoice PDF export shows duplicate CGST tax line item in summary Started after today update.,BILLING,MEDIUM
+Urgent: Customer charged twice on credit card for monthly SaaS subscription Started after today update.,BILLING,CRITICAL
+Urgent: Payment gateway webhook failed to mark enterprise invoice as paid Started after today update.,BILLING,HIGH
+Urgent: Need updated GSTIN number added to our quarterly billing receipt Started after today update.,BILLING,LOW
+Urgent: Refund request for accidental annual plan renewal processed today Started after today update.,BILLING,HIGH
+Urgent: Downloadable CSV billing statement missing currency symbol column Started after today update.,BILLING,LOW
+Urgent: Application crashes with NullPointerException when uploading empty CSV Started after today update.,BUG,HIGH
+Urgent: Dashboard chart fails to render when date filter spans across year Started after today update.,BUG,MEDIUM
+Urgent: Export button freezes browser tab on tables with over 1000 rows Started after today update.,BUG,HIGH
+Urgent: Dark mode toggle resets back to light theme after page refresh Started after today update.,BUG,LOW
+Urgent: Notification bell badge count does not clear after reading alerts Started after today update.,BUG,LOW
+Urgent: Search bar ignores special characters when filtering ticket titles Started after today update.,BUG,MEDIUM
+Urgent: How do I update my profile display name and notification preferences Started after today update.,GENERAL,LOW
+Urgent: Question about upcoming holiday support hours and SLA coverage Started after today update.,GENERAL,LOW
+Urgent: Requesting product documentation PDF for new team members Started after today update.,GENERAL,LOW
+Urgent: Can we schedule a 15 minute walkthrough of the reporting dashboard Started after today update.,GENERAL,MEDIUM
+Urgent: Feedback on keyboard shortcuts and accessibility in ticket table Started after today update.,GENERAL,LOW
+Urgent: VPN keeps disconnecting every 5 minutes with DNS timeout error Needs quick triage.,NETWORK,CRITICAL
+Urgent: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Needs quick triage.,NETWORK,HIGH
+Urgent: Cannot reach internal staging server over office WiFi or VPN Needs quick triage.,NETWORK,HIGH
+Urgent: Slow packet loss and high latency on branch office firewall gateway Needs quick triage.,NETWORK,MEDIUM
+Urgent: SSL certificate warning when connecting to internal proxy server Needs quick triage.,NETWORK,MEDIUM
+Urgent: Requesting static IP whitelist for external partner SFTP connection Needs quick triage.,NETWORK,LOW
+Urgent: SSO login throws 403 Forbidden immediately after Okta password reset Needs quick triage.,ACCESS,HIGH
+Urgent: Account locked out after MFA token failed three times in a row Needs quick triage.,ACCESS,CRITICAL
+Urgent: Need admin role permissions granted for production analytics workspace Needs quick triage.,ACCESS,MEDIUM
+Urgent: New hire onboarding account cannot sign in to corporate email portal Needs quick triage.,ACCESS,HIGH
+Urgent: OAuth token expires every 10 minutes forcing repeated re-authentication Needs quick triage.,ACCESS,MEDIUM
+Urgent: Please revoke access for former contractor account from GitHub org Needs quick triage.,ACCESS,LOW
+Urgent: Production API latency spike 500 error on /api/v2/reports endpoint Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Urgent: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Urgent: PostgreSQL database CPU at 95 percent causing connection pool timeout Needs quick triage.,INFRASTRUCTURE,HIGH
+Urgent: Docker container fails healthcheck after latest CI/CD deployment Needs quick triage.,INFRASTRUCTURE,HIGH
+Urgent: Disk usage alert 85 percent full on log aggregation volume Needs quick triage.,INFRASTRUCTURE,MEDIUM
+Urgent: Need staging environment scaled down overnight to save cloud cost Needs quick triage.,INFRASTRUCTURE,LOW
+Urgent: Invoice PDF export shows duplicate CGST tax line item in summary Needs quick triage.,BILLING,MEDIUM
+Urgent: Customer charged twice on credit card for monthly SaaS subscription Needs quick triage.,BILLING,CRITICAL
+Urgent: Payment gateway webhook failed to mark enterprise invoice as paid Needs quick triage.,BILLING,HIGH
+Urgent: Need updated GSTIN number added to our quarterly billing receipt Needs quick triage.,BILLING,LOW
+Urgent: Refund request for accidental annual plan renewal processed today Needs quick triage.,BILLING,HIGH
+Urgent: Downloadable CSV billing statement missing currency symbol column Needs quick triage.,BILLING,LOW
+Urgent: Application crashes with NullPointerException when uploading empty CSV Needs quick triage.,BUG,HIGH
+Urgent: Dashboard chart fails to render when date filter spans across year Needs quick triage.,BUG,MEDIUM
+Urgent: Export button freezes browser tab on tables with over 1000 rows Needs quick triage.,BUG,HIGH
+Urgent: Dark mode toggle resets back to light theme after page refresh Needs quick triage.,BUG,LOW
+Urgent: Notification bell badge count does not clear after reading alerts Needs quick triage.,BUG,LOW
+Urgent: Search bar ignores special characters when filtering ticket titles Needs quick triage.,BUG,MEDIUM
+Urgent: How do I update my profile display name and notification preferences Needs quick triage.,GENERAL,LOW
+Urgent: Question about upcoming holiday support hours and SLA coverage Needs quick triage.,GENERAL,LOW
+Urgent: Requesting product documentation PDF for new team members Needs quick triage.,GENERAL,LOW
+Urgent: Can we schedule a 15 minute walkthrough of the reporting dashboard Needs quick triage.,GENERAL,MEDIUM
+Urgent: Feedback on keyboard shortcuts and accessibility in ticket table Needs quick triage.,GENERAL,LOW
+Help needed: VPN keeps disconnecting every 5 minutes with DNS timeout error,NETWORK,CRITICAL
+Help needed: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep,NETWORK,HIGH
+Help needed: Cannot reach internal staging server over office WiFi or VPN,NETWORK,HIGH
+Help needed: Slow packet loss and high latency on branch office firewall gateway,NETWORK,MEDIUM
+Help needed: SSL certificate warning when connecting to internal proxy server,NETWORK,MEDIUM
+Help needed: Requesting static IP whitelist for external partner SFTP connection,NETWORK,LOW
+Help needed: SSO login throws 403 Forbidden immediately after Okta password reset,ACCESS,HIGH
+Help needed: Account locked out after MFA token failed three times in a row,ACCESS,CRITICAL
+Help needed: Need admin role permissions granted for production analytics workspace,ACCESS,MEDIUM
+Help needed: New hire onboarding account cannot sign in to corporate email portal,ACCESS,HIGH
+Help needed: OAuth token expires every 10 minutes forcing repeated re-authentication,ACCESS,MEDIUM
+Help needed: Please revoke access for former contractor account from GitHub org,ACCESS,LOW
+Help needed: Production API latency spike 500 error on /api/v2/reports endpoint,INFRASTRUCTURE,CRITICAL
+Help needed: Kubernetes pod crashing with OutOfMemoryError on worker node 3,INFRASTRUCTURE,CRITICAL
+Help needed: PostgreSQL database CPU at 95 percent causing connection pool timeout,INFRASTRUCTURE,HIGH
+Help needed: Docker container fails healthcheck after latest CI/CD deployment,INFRASTRUCTURE,HIGH
+Help needed: Disk usage alert 85 percent full on log aggregation volume,INFRASTRUCTURE,MEDIUM
+Help needed: Need staging environment scaled down overnight to save cloud cost,INFRASTRUCTURE,LOW
+Help needed: Invoice PDF export shows duplicate CGST tax line item in summary,BILLING,MEDIUM
+Help needed: Customer charged twice on credit card for monthly SaaS subscription,BILLING,CRITICAL
+Help needed: Payment gateway webhook failed to mark enterprise invoice as paid,BILLING,HIGH
+Help needed: Need updated GSTIN number added to our quarterly billing receipt,BILLING,LOW
+Help needed: Refund request for accidental annual plan renewal processed today,BILLING,HIGH
+Help needed: Downloadable CSV billing statement missing currency symbol column,BILLING,LOW
+Help needed: Application crashes with NullPointerException when uploading empty CSV,BUG,HIGH
+Help needed: Dashboard chart fails to render when date filter spans across year,BUG,MEDIUM
+Help needed: Export button freezes browser tab on tables with over 1000 rows,BUG,HIGH
+Help needed: Dark mode toggle resets back to light theme after page refresh,BUG,LOW
+Help needed: Notification bell badge count does not clear after reading alerts,BUG,LOW
+Help needed: Search bar ignores special characters when filtering ticket titles,BUG,MEDIUM
+Help needed: How do I update my profile display name and notification preferences,GENERAL,LOW
+Help needed: Question about upcoming holiday support hours and SLA coverage,GENERAL,LOW
+Help needed: Requesting product documentation PDF for new team members,GENERAL,LOW
+Help needed: Can we schedule a 15 minute walkthrough of the reporting dashboard,GENERAL,MEDIUM
+Help needed: Feedback on keyboard shortcuts and accessibility in ticket table,GENERAL,LOW
+Help needed: VPN keeps disconnecting every 5 minutes with DNS timeout error Affecting multiple users.,NETWORK,CRITICAL
+Help needed: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Affecting multiple users.,NETWORK,HIGH
+Help needed: Cannot reach internal staging server over office WiFi or VPN Affecting multiple users.,NETWORK,HIGH
+Help needed: Slow packet loss and high latency on branch office firewall gateway Affecting multiple users.,NETWORK,MEDIUM
+Help needed: SSL certificate warning when connecting to internal proxy server Affecting multiple users.,NETWORK,MEDIUM
+Help needed: Requesting static IP whitelist for external partner SFTP connection Affecting multiple users.,NETWORK,LOW
+Help needed: SSO login throws 403 Forbidden immediately after Okta password reset Affecting multiple users.,ACCESS,HIGH
+Help needed: Account locked out after MFA token failed three times in a row Affecting multiple users.,ACCESS,CRITICAL
+Help needed: Need admin role permissions granted for production analytics workspace Affecting multiple users.,ACCESS,MEDIUM
+Help needed: New hire onboarding account cannot sign in to corporate email portal Affecting multiple users.,ACCESS,HIGH
+Help needed: OAuth token expires every 10 minutes forcing repeated re-authentication Affecting multiple users.,ACCESS,MEDIUM
+Help needed: Please revoke access for former contractor account from GitHub org Affecting multiple users.,ACCESS,LOW
+Help needed: Production API latency spike 500 error on /api/v2/reports endpoint Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Help needed: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Help needed: PostgreSQL database CPU at 95 percent causing connection pool timeout Affecting multiple users.,INFRASTRUCTURE,HIGH
+Help needed: Docker container fails healthcheck after latest CI/CD deployment Affecting multiple users.,INFRASTRUCTURE,HIGH
+Help needed: Disk usage alert 85 percent full on log aggregation volume Affecting multiple users.,INFRASTRUCTURE,MEDIUM
+Help needed: Need staging environment scaled down overnight to save cloud cost Affecting multiple users.,INFRASTRUCTURE,LOW
+Help needed: Invoice PDF export shows duplicate CGST tax line item in summary Affecting multiple users.,BILLING,MEDIUM
+Help needed: Customer charged twice on credit card for monthly SaaS subscription Affecting multiple users.,BILLING,CRITICAL
+Help needed: Payment gateway webhook failed to mark enterprise invoice as paid Affecting multiple users.,BILLING,HIGH
+Help needed: Need updated GSTIN number added to our quarterly billing receipt Affecting multiple users.,BILLING,LOW
+Help needed: Refund request for accidental annual plan renewal processed today Affecting multiple users.,BILLING,HIGH
+Help needed: Downloadable CSV billing statement missing currency symbol column Affecting multiple users.,BILLING,LOW
+Help needed: Application crashes with NullPointerException when uploading empty CSV Affecting multiple users.,BUG,HIGH
+Help needed: Dashboard chart fails to render when date filter spans across year Affecting multiple users.,BUG,MEDIUM
+Help needed: Export button freezes browser tab on tables with over 1000 rows Affecting multiple users.,BUG,HIGH
+Help needed: Dark mode toggle resets back to light theme after page refresh Affecting multiple users.,BUG,LOW
+Help needed: Notification bell badge count does not clear after reading alerts Affecting multiple users.,BUG,LOW
+Help needed: Search bar ignores special characters when filtering ticket titles Affecting multiple users.,BUG,MEDIUM
+Help needed: How do I update my profile display name and notification preferences Affecting multiple users.,GENERAL,LOW
+Help needed: Question about upcoming holiday support hours and SLA coverage Affecting multiple users.,GENERAL,LOW
+Help needed: Requesting product documentation PDF for new team members Affecting multiple users.,GENERAL,LOW
+Help needed: Can we schedule a 15 minute walkthrough of the reporting dashboard Affecting multiple users.,GENERAL,MEDIUM
+Help needed: Feedback on keyboard shortcuts and accessibility in ticket table Affecting multiple users.,GENERAL,LOW
+Help needed: VPN keeps disconnecting every 5 minutes with DNS timeout error Reproducible on Chrome.,NETWORK,CRITICAL
+Help needed: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Reproducible on Chrome.,NETWORK,HIGH
+Help needed: Cannot reach internal staging server over office WiFi or VPN Reproducible on Chrome.,NETWORK,HIGH
+Help needed: Slow packet loss and high latency on branch office firewall gateway Reproducible on Chrome.,NETWORK,MEDIUM
+Help needed: SSL certificate warning when connecting to internal proxy server Reproducible on Chrome.,NETWORK,MEDIUM
+Help needed: Requesting static IP whitelist for external partner SFTP connection Reproducible on Chrome.,NETWORK,LOW
+Help needed: SSO login throws 403 Forbidden immediately after Okta password reset Reproducible on Chrome.,ACCESS,HIGH
+Help needed: Account locked out after MFA token failed three times in a row Reproducible on Chrome.,ACCESS,CRITICAL
+Help needed: Need admin role permissions granted for production analytics workspace Reproducible on Chrome.,ACCESS,MEDIUM
+Help needed: New hire onboarding account cannot sign in to corporate email portal Reproducible on Chrome.,ACCESS,HIGH
+Help needed: OAuth token expires every 10 minutes forcing repeated re-authentication Reproducible on Chrome.,ACCESS,MEDIUM
+Help needed: Please revoke access for former contractor account from GitHub org Reproducible on Chrome.,ACCESS,LOW
+Help needed: Production API latency spike 500 error on /api/v2/reports endpoint Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Help needed: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Help needed: PostgreSQL database CPU at 95 percent causing connection pool timeout Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Help needed: Docker container fails healthcheck after latest CI/CD deployment Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Help needed: Disk usage alert 85 percent full on log aggregation volume Reproducible on Chrome.,INFRASTRUCTURE,MEDIUM
+Help needed: Need staging environment scaled down overnight to save cloud cost Reproducible on Chrome.,INFRASTRUCTURE,LOW
+Help needed: Invoice PDF export shows duplicate CGST tax line item in summary Reproducible on Chrome.,BILLING,MEDIUM
+Help needed: Customer charged twice on credit card for monthly SaaS subscription Reproducible on Chrome.,BILLING,CRITICAL
+Help needed: Payment gateway webhook failed to mark enterprise invoice as paid Reproducible on Chrome.,BILLING,HIGH
+Help needed: Need updated GSTIN number added to our quarterly billing receipt Reproducible on Chrome.,BILLING,LOW
+Help needed: Refund request for accidental annual plan renewal processed today Reproducible on Chrome.,BILLING,HIGH
+Help needed: Downloadable CSV billing statement missing currency symbol column Reproducible on Chrome.,BILLING,LOW
+Help needed: Application crashes with NullPointerException when uploading empty CSV Reproducible on Chrome.,BUG,HIGH
+Help needed: Dashboard chart fails to render when date filter spans across year Reproducible on Chrome.,BUG,MEDIUM
+Help needed: Export button freezes browser tab on tables with over 1000 rows Reproducible on Chrome.,BUG,HIGH
+Help needed: Dark mode toggle resets back to light theme after page refresh Reproducible on Chrome.,BUG,LOW
+Help needed: Notification bell badge count does not clear after reading alerts Reproducible on Chrome.,BUG,LOW
+Help needed: Search bar ignores special characters when filtering ticket titles Reproducible on Chrome.,BUG,MEDIUM
+Help needed: How do I update my profile display name and notification preferences Reproducible on Chrome.,GENERAL,LOW
+Help needed: Question about upcoming holiday support hours and SLA coverage Reproducible on Chrome.,GENERAL,LOW
+Help needed: Requesting product documentation PDF for new team members Reproducible on Chrome.,GENERAL,LOW
+Help needed: Can we schedule a 15 minute walkthrough of the reporting dashboard Reproducible on Chrome.,GENERAL,MEDIUM
+Help needed: Feedback on keyboard shortcuts and accessibility in ticket table Reproducible on Chrome.,GENERAL,LOW
+Help needed: VPN keeps disconnecting every 5 minutes with DNS timeout error Client demo soon.,NETWORK,CRITICAL
+Help needed: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Client demo soon.,NETWORK,HIGH
+Help needed: Cannot reach internal staging server over office WiFi or VPN Client demo soon.,NETWORK,HIGH
+Help needed: Slow packet loss and high latency on branch office firewall gateway Client demo soon.,NETWORK,MEDIUM
+Help needed: SSL certificate warning when connecting to internal proxy server Client demo soon.,NETWORK,MEDIUM
+Help needed: Requesting static IP whitelist for external partner SFTP connection Client demo soon.,NETWORK,LOW
+Help needed: SSO login throws 403 Forbidden immediately after Okta password reset Client demo soon.,ACCESS,HIGH
+Help needed: Account locked out after MFA token failed three times in a row Client demo soon.,ACCESS,CRITICAL
+Help needed: Need admin role permissions granted for production analytics workspace Client demo soon.,ACCESS,MEDIUM
+Help needed: New hire onboarding account cannot sign in to corporate email portal Client demo soon.,ACCESS,HIGH
+Help needed: OAuth token expires every 10 minutes forcing repeated re-authentication Client demo soon.,ACCESS,MEDIUM
+Help needed: Please revoke access for former contractor account from GitHub org Client demo soon.,ACCESS,LOW
+Help needed: Production API latency spike 500 error on /api/v2/reports endpoint Client demo soon.,INFRASTRUCTURE,CRITICAL
+Help needed: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Client demo soon.,INFRASTRUCTURE,CRITICAL
+Help needed: PostgreSQL database CPU at 95 percent causing connection pool timeout Client demo soon.,INFRASTRUCTURE,HIGH
+Help needed: Docker container fails healthcheck after latest CI/CD deployment Client demo soon.,INFRASTRUCTURE,HIGH
+Help needed: Disk usage alert 85 percent full on log aggregation volume Client demo soon.,INFRASTRUCTURE,MEDIUM
+Help needed: Need staging environment scaled down overnight to save cloud cost Client demo soon.,INFRASTRUCTURE,LOW
+Help needed: Invoice PDF export shows duplicate CGST tax line item in summary Client demo soon.,BILLING,MEDIUM
+Help needed: Customer charged twice on credit card for monthly SaaS subscription Client demo soon.,BILLING,CRITICAL
+Help needed: Payment gateway webhook failed to mark enterprise invoice as paid Client demo soon.,BILLING,HIGH
+Help needed: Need updated GSTIN number added to our quarterly billing receipt Client demo soon.,BILLING,LOW
+Help needed: Refund request for accidental annual plan renewal processed today Client demo soon.,BILLING,HIGH
+Help needed: Downloadable CSV billing statement missing currency symbol column Client demo soon.,BILLING,LOW
+Help needed: Application crashes with NullPointerException when uploading empty CSV Client demo soon.,BUG,HIGH
+Help needed: Dashboard chart fails to render when date filter spans across year Client demo soon.,BUG,MEDIUM
+Help needed: Export button freezes browser tab on tables with over 1000 rows Client demo soon.,BUG,HIGH
+Help needed: Dark mode toggle resets back to light theme after page refresh Client demo soon.,BUG,LOW
+Help needed: Notification bell badge count does not clear after reading alerts Client demo soon.,BUG,LOW
+Help needed: Search bar ignores special characters when filtering ticket titles Client demo soon.,BUG,MEDIUM
+Help needed: How do I update my profile display name and notification preferences Client demo soon.,GENERAL,LOW
+Help needed: Question about upcoming holiday support hours and SLA coverage Client demo soon.,GENERAL,LOW
+Help needed: Requesting product documentation PDF for new team members Client demo soon.,GENERAL,LOW
+Help needed: Can we schedule a 15 minute walkthrough of the reporting dashboard Client demo soon.,GENERAL,MEDIUM
+Help needed: Feedback on keyboard shortcuts and accessibility in ticket table Client demo soon.,GENERAL,LOW
+Team blocked: VPN keeps disconnecting every 5 minutes with DNS timeout error Please assist ASAP.,NETWORK,CRITICAL
+Team blocked: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Please assist ASAP.,NETWORK,HIGH
+Team blocked: Cannot reach internal staging server over office WiFi or VPN Please assist ASAP.,NETWORK,HIGH
+Team blocked: Slow packet loss and high latency on branch office firewall gateway Please assist ASAP.,NETWORK,MEDIUM
+Team blocked: SSL certificate warning when connecting to internal proxy server Please assist ASAP.,NETWORK,MEDIUM
+Team blocked: Requesting static IP whitelist for external partner SFTP connection Please assist ASAP.,NETWORK,LOW
+Team blocked: SSO login throws 403 Forbidden immediately after Okta password reset Please assist ASAP.,ACCESS,HIGH
+Team blocked: Account locked out after MFA token failed three times in a row Please assist ASAP.,ACCESS,CRITICAL
+Team blocked: Need admin role permissions granted for production analytics workspace Please assist ASAP.,ACCESS,MEDIUM
+Team blocked: New hire onboarding account cannot sign in to corporate email portal Please assist ASAP.,ACCESS,HIGH
+Team blocked: OAuth token expires every 10 minutes forcing repeated re-authentication Please assist ASAP.,ACCESS,MEDIUM
+Team blocked: Please revoke access for former contractor account from GitHub org Please assist ASAP.,ACCESS,LOW
+Team blocked: Production API latency spike 500 error on /api/v2/reports endpoint Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Team blocked: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Team blocked: PostgreSQL database CPU at 95 percent causing connection pool timeout Please assist ASAP.,INFRASTRUCTURE,HIGH
+Team blocked: Docker container fails healthcheck after latest CI/CD deployment Please assist ASAP.,INFRASTRUCTURE,HIGH
+Team blocked: Disk usage alert 85 percent full on log aggregation volume Please assist ASAP.,INFRASTRUCTURE,MEDIUM
+Team blocked: Need staging environment scaled down overnight to save cloud cost Please assist ASAP.,INFRASTRUCTURE,LOW
+Team blocked: Invoice PDF export shows duplicate CGST tax line item in summary Please assist ASAP.,BILLING,MEDIUM
+Team blocked: Customer charged twice on credit card for monthly SaaS subscription Please assist ASAP.,BILLING,CRITICAL
+Team blocked: Payment gateway webhook failed to mark enterprise invoice as paid Please assist ASAP.,BILLING,HIGH
+Team blocked: Need updated GSTIN number added to our quarterly billing receipt Please assist ASAP.,BILLING,LOW
+Team blocked: Refund request for accidental annual plan renewal processed today Please assist ASAP.,BILLING,HIGH
+Team blocked: Downloadable CSV billing statement missing currency symbol column Please assist ASAP.,BILLING,LOW
+Team blocked: Application crashes with NullPointerException when uploading empty CSV Please assist ASAP.,BUG,HIGH
+Team blocked: Dashboard chart fails to render when date filter spans across year Please assist ASAP.,BUG,MEDIUM
+Team blocked: Export button freezes browser tab on tables with over 1000 rows Please assist ASAP.,BUG,HIGH
+Team blocked: Dark mode toggle resets back to light theme after page refresh Please assist ASAP.,BUG,LOW
+Team blocked: Notification bell badge count does not clear after reading alerts Please assist ASAP.,BUG,LOW
+Team blocked: Search bar ignores special characters when filtering ticket titles Please assist ASAP.,BUG,MEDIUM
+Team blocked: How do I update my profile display name and notification preferences Please assist ASAP.,GENERAL,LOW
+Team blocked: Question about upcoming holiday support hours and SLA coverage Please assist ASAP.,GENERAL,LOW
+Team blocked: Requesting product documentation PDF for new team members Please assist ASAP.,GENERAL,LOW
+Team blocked: Can we schedule a 15 minute walkthrough of the reporting dashboard Please assist ASAP.,GENERAL,MEDIUM
+Team blocked: Feedback on keyboard shortcuts and accessibility in ticket table Please assist ASAP.,GENERAL,LOW
+Team blocked: VPN keeps disconnecting every 5 minutes with DNS timeout error Started after today update.,NETWORK,CRITICAL
+Team blocked: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Started after today update.,NETWORK,HIGH
+Team blocked: Cannot reach internal staging server over office WiFi or VPN Started after today update.,NETWORK,HIGH
+Team blocked: Slow packet loss and high latency on branch office firewall gateway Started after today update.,NETWORK,MEDIUM
+Team blocked: SSL certificate warning when connecting to internal proxy server Started after today update.,NETWORK,MEDIUM
+Team blocked: Requesting static IP whitelist for external partner SFTP connection Started after today update.,NETWORK,LOW
+Team blocked: SSO login throws 403 Forbidden immediately after Okta password reset Started after today update.,ACCESS,HIGH
+Team blocked: Account locked out after MFA token failed three times in a row Started after today update.,ACCESS,CRITICAL
+Team blocked: Need admin role permissions granted for production analytics workspace Started after today update.,ACCESS,MEDIUM
+Team blocked: New hire onboarding account cannot sign in to corporate email portal Started after today update.,ACCESS,HIGH
+Team blocked: OAuth token expires every 10 minutes forcing repeated re-authentication Started after today update.,ACCESS,MEDIUM
+Team blocked: Please revoke access for former contractor account from GitHub org Started after today update.,ACCESS,LOW
+Team blocked: Production API latency spike 500 error on /api/v2/reports endpoint Started after today update.,INFRASTRUCTURE,CRITICAL
+Team blocked: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Started after today update.,INFRASTRUCTURE,CRITICAL
+Team blocked: PostgreSQL database CPU at 95 percent causing connection pool timeout Started after today update.,INFRASTRUCTURE,HIGH
+Team blocked: Docker container fails healthcheck after latest CI/CD deployment Started after today update.,INFRASTRUCTURE,HIGH
+Team blocked: Disk usage alert 85 percent full on log aggregation volume Started after today update.,INFRASTRUCTURE,MEDIUM
+Team blocked: Need staging environment scaled down overnight to save cloud cost Started after today update.,INFRASTRUCTURE,LOW
+Team blocked: Invoice PDF export shows duplicate CGST tax line item in summary Started after today update.,BILLING,MEDIUM
+Team blocked: Customer charged twice on credit card for monthly SaaS subscription Started after today update.,BILLING,CRITICAL
+Team blocked: Payment gateway webhook failed to mark enterprise invoice as paid Started after today update.,BILLING,HIGH
+Team blocked: Need updated GSTIN number added to our quarterly billing receipt Started after today update.,BILLING,LOW
+Team blocked: Refund request for accidental annual plan renewal processed today Started after today update.,BILLING,HIGH
+Team blocked: Downloadable CSV billing statement missing currency symbol column Started after today update.,BILLING,LOW
+Team blocked: Application crashes with NullPointerException when uploading empty CSV Started after today update.,BUG,HIGH
+Team blocked: Dashboard chart fails to render when date filter spans across year Started after today update.,BUG,MEDIUM
+Team blocked: Export button freezes browser tab on tables with over 1000 rows Started after today update.,BUG,HIGH
+Team blocked: Dark mode toggle resets back to light theme after page refresh Started after today update.,BUG,LOW
+Team blocked: Notification bell badge count does not clear after reading alerts Started after today update.,BUG,LOW
+Team blocked: Search bar ignores special characters when filtering ticket titles Started after today update.,BUG,MEDIUM
+Team blocked: How do I update my profile display name and notification preferences Started after today update.,GENERAL,LOW
+Team blocked: Question about upcoming holiday support hours and SLA coverage Started after today update.,GENERAL,LOW
+Team blocked: Requesting product documentation PDF for new team members Started after today update.,GENERAL,LOW
+Team blocked: Can we schedule a 15 minute walkthrough of the reporting dashboard Started after today update.,GENERAL,MEDIUM
+Team blocked: Feedback on keyboard shortcuts and accessibility in ticket table Started after today update.,GENERAL,LOW
+Team blocked: VPN keeps disconnecting every 5 minutes with DNS timeout error Needs quick triage.,NETWORK,CRITICAL
+Team blocked: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Needs quick triage.,NETWORK,HIGH
+Team blocked: Cannot reach internal staging server over office WiFi or VPN Needs quick triage.,NETWORK,HIGH
+Team blocked: Slow packet loss and high latency on branch office firewall gateway Needs quick triage.,NETWORK,MEDIUM
+Team blocked: SSL certificate warning when connecting to internal proxy server Needs quick triage.,NETWORK,MEDIUM
+Team blocked: Requesting static IP whitelist for external partner SFTP connection Needs quick triage.,NETWORK,LOW
+Team blocked: SSO login throws 403 Forbidden immediately after Okta password reset Needs quick triage.,ACCESS,HIGH
+Team blocked: Account locked out after MFA token failed three times in a row Needs quick triage.,ACCESS,CRITICAL
+Team blocked: Need admin role permissions granted for production analytics workspace Needs quick triage.,ACCESS,MEDIUM
+Team blocked: New hire onboarding account cannot sign in to corporate email portal Needs quick triage.,ACCESS,HIGH
+Team blocked: OAuth token expires every 10 minutes forcing repeated re-authentication Needs quick triage.,ACCESS,MEDIUM
+Team blocked: Please revoke access for former contractor account from GitHub org Needs quick triage.,ACCESS,LOW
+Team blocked: Production API latency spike 500 error on /api/v2/reports endpoint Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Team blocked: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Team blocked: PostgreSQL database CPU at 95 percent causing connection pool timeout Needs quick triage.,INFRASTRUCTURE,HIGH
+Team blocked: Docker container fails healthcheck after latest CI/CD deployment Needs quick triage.,INFRASTRUCTURE,HIGH
+Team blocked: Disk usage alert 85 percent full on log aggregation volume Needs quick triage.,INFRASTRUCTURE,MEDIUM
+Team blocked: Need staging environment scaled down overnight to save cloud cost Needs quick triage.,INFRASTRUCTURE,LOW
+Team blocked: Invoice PDF export shows duplicate CGST tax line item in summary Needs quick triage.,BILLING,MEDIUM
+Team blocked: Customer charged twice on credit card for monthly SaaS subscription Needs quick triage.,BILLING,CRITICAL
+Team blocked: Payment gateway webhook failed to mark enterprise invoice as paid Needs quick triage.,BILLING,HIGH
+Team blocked: Need updated GSTIN number added to our quarterly billing receipt Needs quick triage.,BILLING,LOW
+Team blocked: Refund request for accidental annual plan renewal processed today Needs quick triage.,BILLING,HIGH
+Team blocked: Downloadable CSV billing statement missing currency symbol column Needs quick triage.,BILLING,LOW
+Team blocked: Application crashes with NullPointerException when uploading empty CSV Needs quick triage.,BUG,HIGH
+Team blocked: Dashboard chart fails to render when date filter spans across year Needs quick triage.,BUG,MEDIUM
+Team blocked: Export button freezes browser tab on tables with over 1000 rows Needs quick triage.,BUG,HIGH
+Team blocked: Dark mode toggle resets back to light theme after page refresh Needs quick triage.,BUG,LOW
+Team blocked: Notification bell badge count does not clear after reading alerts Needs quick triage.,BUG,LOW
+Team blocked: Search bar ignores special characters when filtering ticket titles Needs quick triage.,BUG,MEDIUM
+Team blocked: How do I update my profile display name and notification preferences Needs quick triage.,GENERAL,LOW
+Team blocked: Question about upcoming holiday support hours and SLA coverage Needs quick triage.,GENERAL,LOW
+Team blocked: Requesting product documentation PDF for new team members Needs quick triage.,GENERAL,LOW
+Team blocked: Can we schedule a 15 minute walkthrough of the reporting dashboard Needs quick triage.,GENERAL,MEDIUM
+Team blocked: Feedback on keyboard shortcuts and accessibility in ticket table Needs quick triage.,GENERAL,LOW
+Reporting issue: VPN keeps disconnecting every 5 minutes with DNS timeout error,NETWORK,CRITICAL
+Reporting issue: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep,NETWORK,HIGH
+Reporting issue: Cannot reach internal staging server over office WiFi or VPN,NETWORK,HIGH
+Reporting issue: Slow packet loss and high latency on branch office firewall gateway,NETWORK,MEDIUM
+Reporting issue: SSL certificate warning when connecting to internal proxy server,NETWORK,MEDIUM
+Reporting issue: Requesting static IP whitelist for external partner SFTP connection,NETWORK,LOW
+Reporting issue: SSO login throws 403 Forbidden immediately after Okta password reset,ACCESS,HIGH
+Reporting issue: Account locked out after MFA token failed three times in a row,ACCESS,CRITICAL
+Reporting issue: Need admin role permissions granted for production analytics workspace,ACCESS,MEDIUM
+Reporting issue: New hire onboarding account cannot sign in to corporate email portal,ACCESS,HIGH
+Reporting issue: OAuth token expires every 10 minutes forcing repeated re-authentication,ACCESS,MEDIUM
+Reporting issue: Please revoke access for former contractor account from GitHub org,ACCESS,LOW
+Reporting issue: Production API latency spike 500 error on /api/v2/reports endpoint,INFRASTRUCTURE,CRITICAL
+Reporting issue: Kubernetes pod crashing with OutOfMemoryError on worker node 3,INFRASTRUCTURE,CRITICAL
+Reporting issue: PostgreSQL database CPU at 95 percent causing connection pool timeout,INFRASTRUCTURE,HIGH
+Reporting issue: Docker container fails healthcheck after latest CI/CD deployment,INFRASTRUCTURE,HIGH
+Reporting issue: Disk usage alert 85 percent full on log aggregation volume,INFRASTRUCTURE,MEDIUM
+Reporting issue: Need staging environment scaled down overnight to save cloud cost,INFRASTRUCTURE,LOW
+Reporting issue: Invoice PDF export shows duplicate CGST tax line item in summary,BILLING,MEDIUM
+Reporting issue: Customer charged twice on credit card for monthly SaaS subscription,BILLING,CRITICAL
+Reporting issue: Payment gateway webhook failed to mark enterprise invoice as paid,BILLING,HIGH
+Reporting issue: Need updated GSTIN number added to our quarterly billing receipt,BILLING,LOW
+Reporting issue: Refund request for accidental annual plan renewal processed today,BILLING,HIGH
+Reporting issue: Downloadable CSV billing statement missing currency symbol column,BILLING,LOW
+Reporting issue: Application crashes with NullPointerException when uploading empty CSV,BUG,HIGH
+Reporting issue: Dashboard chart fails to render when date filter spans across year,BUG,MEDIUM
+Reporting issue: Export button freezes browser tab on tables with over 1000 rows,BUG,HIGH
+Reporting issue: Dark mode toggle resets back to light theme after page refresh,BUG,LOW
+Reporting issue: Notification bell badge count does not clear after reading alerts,BUG,LOW
+Reporting issue: Search bar ignores special characters when filtering ticket titles,BUG,MEDIUM
+Reporting issue: How do I update my profile display name and notification preferences,GENERAL,LOW
+Reporting issue: Question about upcoming holiday support hours and SLA coverage,GENERAL,LOW
+Reporting issue: Requesting product documentation PDF for new team members,GENERAL,LOW
+Reporting issue: Can we schedule a 15 minute walkthrough of the reporting dashboard,GENERAL,MEDIUM
+Reporting issue: Feedback on keyboard shortcuts and accessibility in ticket table,GENERAL,LOW
+Reporting issue: VPN keeps disconnecting every 5 minutes with DNS timeout error Affecting multiple users.,NETWORK,CRITICAL
+Reporting issue: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Affecting multiple users.,NETWORK,HIGH
+Reporting issue: Cannot reach internal staging server over office WiFi or VPN Affecting multiple users.,NETWORK,HIGH
+Reporting issue: Slow packet loss and high latency on branch office firewall gateway Affecting multiple users.,NETWORK,MEDIUM
+Reporting issue: SSL certificate warning when connecting to internal proxy server Affecting multiple users.,NETWORK,MEDIUM
+Reporting issue: Requesting static IP whitelist for external partner SFTP connection Affecting multiple users.,NETWORK,LOW
+Reporting issue: SSO login throws 403 Forbidden immediately after Okta password reset Affecting multiple users.,ACCESS,HIGH
+Reporting issue: Account locked out after MFA token failed three times in a row Affecting multiple users.,ACCESS,CRITICAL
+Reporting issue: Need admin role permissions granted for production analytics workspace Affecting multiple users.,ACCESS,MEDIUM
+Reporting issue: New hire onboarding account cannot sign in to corporate email portal Affecting multiple users.,ACCESS,HIGH
+Reporting issue: OAuth token expires every 10 minutes forcing repeated re-authentication Affecting multiple users.,ACCESS,MEDIUM
+Reporting issue: Please revoke access for former contractor account from GitHub org Affecting multiple users.,ACCESS,LOW
+Reporting issue: Production API latency spike 500 error on /api/v2/reports endpoint Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Reporting issue: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Reporting issue: PostgreSQL database CPU at 95 percent causing connection pool timeout Affecting multiple users.,INFRASTRUCTURE,HIGH
+Reporting issue: Docker container fails healthcheck after latest CI/CD deployment Affecting multiple users.,INFRASTRUCTURE,HIGH
+Reporting issue: Disk usage alert 85 percent full on log aggregation volume Affecting multiple users.,INFRASTRUCTURE,MEDIUM
+Reporting issue: Need staging environment scaled down overnight to save cloud cost Affecting multiple users.,INFRASTRUCTURE,LOW
+Reporting issue: Invoice PDF export shows duplicate CGST tax line item in summary Affecting multiple users.,BILLING,MEDIUM
+Reporting issue: Customer charged twice on credit card for monthly SaaS subscription Affecting multiple users.,BILLING,CRITICAL
+Reporting issue: Payment gateway webhook failed to mark enterprise invoice as paid Affecting multiple users.,BILLING,HIGH
+Reporting issue: Need updated GSTIN number added to our quarterly billing receipt Affecting multiple users.,BILLING,LOW
+Reporting issue: Refund request for accidental annual plan renewal processed today Affecting multiple users.,BILLING,HIGH
+Reporting issue: Downloadable CSV billing statement missing currency symbol column Affecting multiple users.,BILLING,LOW
+Reporting issue: Application crashes with NullPointerException when uploading empty CSV Affecting multiple users.,BUG,HIGH
+Reporting issue: Dashboard chart fails to render when date filter spans across year Affecting multiple users.,BUG,MEDIUM
+Reporting issue: Export button freezes browser tab on tables with over 1000 rows Affecting multiple users.,BUG,HIGH
+Reporting issue: Dark mode toggle resets back to light theme after page refresh Affecting multiple users.,BUG,LOW
+Reporting issue: Notification bell badge count does not clear after reading alerts Affecting multiple users.,BUG,LOW
+Reporting issue: Search bar ignores special characters when filtering ticket titles Affecting multiple users.,BUG,MEDIUM
+Reporting issue: How do I update my profile display name and notification preferences Affecting multiple users.,GENERAL,LOW
+Reporting issue: Question about upcoming holiday support hours and SLA coverage Affecting multiple users.,GENERAL,LOW
+Reporting issue: Requesting product documentation PDF for new team members Affecting multiple users.,GENERAL,LOW
+Reporting issue: Can we schedule a 15 minute walkthrough of the reporting dashboard Affecting multiple users.,GENERAL,MEDIUM
+Reporting issue: Feedback on keyboard shortcuts and accessibility in ticket table Affecting multiple users.,GENERAL,LOW
+Reporting issue: VPN keeps disconnecting every 5 minutes with DNS timeout error Reproducible on Chrome.,NETWORK,CRITICAL
+Reporting issue: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Reproducible on Chrome.,NETWORK,HIGH
+Reporting issue: Cannot reach internal staging server over office WiFi or VPN Reproducible on Chrome.,NETWORK,HIGH
+Reporting issue: Slow packet loss and high latency on branch office firewall gateway Reproducible on Chrome.,NETWORK,MEDIUM
+Reporting issue: SSL certificate warning when connecting to internal proxy server Reproducible on Chrome.,NETWORK,MEDIUM
+Reporting issue: Requesting static IP whitelist for external partner SFTP connection Reproducible on Chrome.,NETWORK,LOW
+Reporting issue: SSO login throws 403 Forbidden immediately after Okta password reset Reproducible on Chrome.,ACCESS,HIGH
+Reporting issue: Account locked out after MFA token failed three times in a row Reproducible on Chrome.,ACCESS,CRITICAL
+Reporting issue: Need admin role permissions granted for production analytics workspace Reproducible on Chrome.,ACCESS,MEDIUM
+Reporting issue: New hire onboarding account cannot sign in to corporate email portal Reproducible on Chrome.,ACCESS,HIGH
+Reporting issue: OAuth token expires every 10 minutes forcing repeated re-authentication Reproducible on Chrome.,ACCESS,MEDIUM
+Reporting issue: Please revoke access for former contractor account from GitHub org Reproducible on Chrome.,ACCESS,LOW
+Reporting issue: Production API latency spike 500 error on /api/v2/reports endpoint Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Reporting issue: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Reporting issue: PostgreSQL database CPU at 95 percent causing connection pool timeout Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Reporting issue: Docker container fails healthcheck after latest CI/CD deployment Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Reporting issue: Disk usage alert 85 percent full on log aggregation volume Reproducible on Chrome.,INFRASTRUCTURE,MEDIUM
+Reporting issue: Need staging environment scaled down overnight to save cloud cost Reproducible on Chrome.,INFRASTRUCTURE,LOW
+Reporting issue: Invoice PDF export shows duplicate CGST tax line item in summary Reproducible on Chrome.,BILLING,MEDIUM
+Reporting issue: Customer charged twice on credit card for monthly SaaS subscription Reproducible on Chrome.,BILLING,CRITICAL
+Reporting issue: Payment gateway webhook failed to mark enterprise invoice as paid Reproducible on Chrome.,BILLING,HIGH
+Reporting issue: Need updated GSTIN number added to our quarterly billing receipt Reproducible on Chrome.,BILLING,LOW
+Reporting issue: Refund request for accidental annual plan renewal processed today Reproducible on Chrome.,BILLING,HIGH
+Reporting issue: Downloadable CSV billing statement missing currency symbol column Reproducible on Chrome.,BILLING,LOW
+Reporting issue: Application crashes with NullPointerException when uploading empty CSV Reproducible on Chrome.,BUG,HIGH
+Reporting issue: Dashboard chart fails to render when date filter spans across year Reproducible on Chrome.,BUG,MEDIUM
+Reporting issue: Export button freezes browser tab on tables with over 1000 rows Reproducible on Chrome.,BUG,HIGH
+Reporting issue: Dark mode toggle resets back to light theme after page refresh Reproducible on Chrome.,BUG,LOW
+Reporting issue: Notification bell badge count does not clear after reading alerts Reproducible on Chrome.,BUG,LOW
+Reporting issue: Search bar ignores special characters when filtering ticket titles Reproducible on Chrome.,BUG,MEDIUM
+Reporting issue: How do I update my profile display name and notification preferences Reproducible on Chrome.,GENERAL,LOW
+Reporting issue: Question about upcoming holiday support hours and SLA coverage Reproducible on Chrome.,GENERAL,LOW
+Reporting issue: Requesting product documentation PDF for new team members Reproducible on Chrome.,GENERAL,LOW
+Reporting issue: Can we schedule a 15 minute walkthrough of the reporting dashboard Reproducible on Chrome.,GENERAL,MEDIUM
+Reporting issue: Feedback on keyboard shortcuts and accessibility in ticket table Reproducible on Chrome.,GENERAL,LOW
+Reporting issue: VPN keeps disconnecting every 5 minutes with DNS timeout error Client demo soon.,NETWORK,CRITICAL
+Reporting issue: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Client demo soon.,NETWORK,HIGH
+Reporting issue: Cannot reach internal staging server over office WiFi or VPN Client demo soon.,NETWORK,HIGH
+Reporting issue: Slow packet loss and high latency on branch office firewall gateway Client demo soon.,NETWORK,MEDIUM
+Reporting issue: SSL certificate warning when connecting to internal proxy server Client demo soon.,NETWORK,MEDIUM
+Reporting issue: Requesting static IP whitelist for external partner SFTP connection Client demo soon.,NETWORK,LOW
+Reporting issue: SSO login throws 403 Forbidden immediately after Okta password reset Client demo soon.,ACCESS,HIGH
+Reporting issue: Account locked out after MFA token failed three times in a row Client demo soon.,ACCESS,CRITICAL
+Reporting issue: Need admin role permissions granted for production analytics workspace Client demo soon.,ACCESS,MEDIUM
+Reporting issue: New hire onboarding account cannot sign in to corporate email portal Client demo soon.,ACCESS,HIGH
+Reporting issue: OAuth token expires every 10 minutes forcing repeated re-authentication Client demo soon.,ACCESS,MEDIUM
+Reporting issue: Please revoke access for former contractor account from GitHub org Client demo soon.,ACCESS,LOW
+Reporting issue: Production API latency spike 500 error on /api/v2/reports endpoint Client demo soon.,INFRASTRUCTURE,CRITICAL
+Reporting issue: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Client demo soon.,INFRASTRUCTURE,CRITICAL
+Reporting issue: PostgreSQL database CPU at 95 percent causing connection pool timeout Client demo soon.,INFRASTRUCTURE,HIGH
+Reporting issue: Docker container fails healthcheck after latest CI/CD deployment Client demo soon.,INFRASTRUCTURE,HIGH
+Reporting issue: Disk usage alert 85 percent full on log aggregation volume Client demo soon.,INFRASTRUCTURE,MEDIUM
+Reporting issue: Need staging environment scaled down overnight to save cloud cost Client demo soon.,INFRASTRUCTURE,LOW
+Reporting issue: Invoice PDF export shows duplicate CGST tax line item in summary Client demo soon.,BILLING,MEDIUM
+Reporting issue: Customer charged twice on credit card for monthly SaaS subscription Client demo soon.,BILLING,CRITICAL
+Reporting issue: Payment gateway webhook failed to mark enterprise invoice as paid Client demo soon.,BILLING,HIGH
+Reporting issue: Need updated GSTIN number added to our quarterly billing receipt Client demo soon.,BILLING,LOW
+Reporting issue: Refund request for accidental annual plan renewal processed today Client demo soon.,BILLING,HIGH
+Reporting issue: Downloadable CSV billing statement missing currency symbol column Client demo soon.,BILLING,LOW
+Reporting issue: Application crashes with NullPointerException when uploading empty CSV Client demo soon.,BUG,HIGH
+Reporting issue: Dashboard chart fails to render when date filter spans across year Client demo soon.,BUG,MEDIUM
+Reporting issue: Export button freezes browser tab on tables with over 1000 rows Client demo soon.,BUG,HIGH
+Reporting issue: Dark mode toggle resets back to light theme after page refresh Client demo soon.,BUG,LOW
+Reporting issue: Notification bell badge count does not clear after reading alerts Client demo soon.,BUG,LOW
+Reporting issue: Search bar ignores special characters when filtering ticket titles Client demo soon.,BUG,MEDIUM
+Reporting issue: How do I update my profile display name and notification preferences Client demo soon.,GENERAL,LOW
+Reporting issue: Question about upcoming holiday support hours and SLA coverage Client demo soon.,GENERAL,LOW
+Reporting issue: Requesting product documentation PDF for new team members Client demo soon.,GENERAL,LOW
+Reporting issue: Can we schedule a 15 minute walkthrough of the reporting dashboard Client demo soon.,GENERAL,MEDIUM
+Reporting issue: Feedback on keyboard shortcuts and accessibility in ticket table Client demo soon.,GENERAL,LOW
+Customer ticket: VPN keeps disconnecting every 5 minutes with DNS timeout error Please assist ASAP.,NETWORK,CRITICAL
+Customer ticket: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Please assist ASAP.,NETWORK,HIGH
+Customer ticket: Cannot reach internal staging server over office WiFi or VPN Please assist ASAP.,NETWORK,HIGH
+Customer ticket: Slow packet loss and high latency on branch office firewall gateway Please assist ASAP.,NETWORK,MEDIUM
+Customer ticket: SSL certificate warning when connecting to internal proxy server Please assist ASAP.,NETWORK,MEDIUM
+Customer ticket: Requesting static IP whitelist for external partner SFTP connection Please assist ASAP.,NETWORK,LOW
+Customer ticket: SSO login throws 403 Forbidden immediately after Okta password reset Please assist ASAP.,ACCESS,HIGH
+Customer ticket: Account locked out after MFA token failed three times in a row Please assist ASAP.,ACCESS,CRITICAL
+Customer ticket: Need admin role permissions granted for production analytics workspace Please assist ASAP.,ACCESS,MEDIUM
+Customer ticket: New hire onboarding account cannot sign in to corporate email portal Please assist ASAP.,ACCESS,HIGH
+Customer ticket: OAuth token expires every 10 minutes forcing repeated re-authentication Please assist ASAP.,ACCESS,MEDIUM
+Customer ticket: Please revoke access for former contractor account from GitHub org Please assist ASAP.,ACCESS,LOW
+Customer ticket: Production API latency spike 500 error on /api/v2/reports endpoint Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Customer ticket: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Customer ticket: PostgreSQL database CPU at 95 percent causing connection pool timeout Please assist ASAP.,INFRASTRUCTURE,HIGH
+Customer ticket: Docker container fails healthcheck after latest CI/CD deployment Please assist ASAP.,INFRASTRUCTURE,HIGH
+Customer ticket: Disk usage alert 85 percent full on log aggregation volume Please assist ASAP.,INFRASTRUCTURE,MEDIUM
+Customer ticket: Need staging environment scaled down overnight to save cloud cost Please assist ASAP.,INFRASTRUCTURE,LOW
+Customer ticket: Invoice PDF export shows duplicate CGST tax line item in summary Please assist ASAP.,BILLING,MEDIUM
+Customer ticket: Customer charged twice on credit card for monthly SaaS subscription Please assist ASAP.,BILLING,CRITICAL
+Customer ticket: Payment gateway webhook failed to mark enterprise invoice as paid Please assist ASAP.,BILLING,HIGH
+Customer ticket: Need updated GSTIN number added to our quarterly billing receipt Please assist ASAP.,BILLING,LOW
+Customer ticket: Refund request for accidental annual plan renewal processed today Please assist ASAP.,BILLING,HIGH
+Customer ticket: Downloadable CSV billing statement missing currency symbol column Please assist ASAP.,BILLING,LOW
+Customer ticket: Application crashes with NullPointerException when uploading empty CSV Please assist ASAP.,BUG,HIGH
+Customer ticket: Dashboard chart fails to render when date filter spans across year Please assist ASAP.,BUG,MEDIUM
+Customer ticket: Export button freezes browser tab on tables with over 1000 rows Please assist ASAP.,BUG,HIGH
+Customer ticket: Dark mode toggle resets back to light theme after page refresh Please assist ASAP.,BUG,LOW
+Customer ticket: Notification bell badge count does not clear after reading alerts Please assist ASAP.,BUG,LOW
+Customer ticket: Search bar ignores special characters when filtering ticket titles Please assist ASAP.,BUG,MEDIUM
+Customer ticket: How do I update my profile display name and notification preferences Please assist ASAP.,GENERAL,LOW
+Customer ticket: Question about upcoming holiday support hours and SLA coverage Please assist ASAP.,GENERAL,LOW
+Customer ticket: Requesting product documentation PDF for new team members Please assist ASAP.,GENERAL,LOW
+Customer ticket: Can we schedule a 15 minute walkthrough of the reporting dashboard Please assist ASAP.,GENERAL,MEDIUM
+Customer ticket: Feedback on keyboard shortcuts and accessibility in ticket table Please assist ASAP.,GENERAL,LOW
+Customer ticket: VPN keeps disconnecting every 5 minutes with DNS timeout error Started after today update.,NETWORK,CRITICAL
+Customer ticket: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Started after today update.,NETWORK,HIGH
+Customer ticket: Cannot reach internal staging server over office WiFi or VPN Started after today update.,NETWORK,HIGH
+Customer ticket: Slow packet loss and high latency on branch office firewall gateway Started after today update.,NETWORK,MEDIUM
+Customer ticket: SSL certificate warning when connecting to internal proxy server Started after today update.,NETWORK,MEDIUM
+Customer ticket: Requesting static IP whitelist for external partner SFTP connection Started after today update.,NETWORK,LOW
+Customer ticket: SSO login throws 403 Forbidden immediately after Okta password reset Started after today update.,ACCESS,HIGH
+Customer ticket: Account locked out after MFA token failed three times in a row Started after today update.,ACCESS,CRITICAL
+Customer ticket: Need admin role permissions granted for production analytics workspace Started after today update.,ACCESS,MEDIUM
+Customer ticket: New hire onboarding account cannot sign in to corporate email portal Started after today update.,ACCESS,HIGH
+Customer ticket: OAuth token expires every 10 minutes forcing repeated re-authentication Started after today update.,ACCESS,MEDIUM
+Customer ticket: Please revoke access for former contractor account from GitHub org Started after today update.,ACCESS,LOW
+Customer ticket: Production API latency spike 500 error on /api/v2/reports endpoint Started after today update.,INFRASTRUCTURE,CRITICAL
+Customer ticket: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Started after today update.,INFRASTRUCTURE,CRITICAL
+Customer ticket: PostgreSQL database CPU at 95 percent causing connection pool timeout Started after today update.,INFRASTRUCTURE,HIGH
+Customer ticket: Docker container fails healthcheck after latest CI/CD deployment Started after today update.,INFRASTRUCTURE,HIGH
+Customer ticket: Disk usage alert 85 percent full on log aggregation volume Started after today update.,INFRASTRUCTURE,MEDIUM
+Customer ticket: Need staging environment scaled down overnight to save cloud cost Started after today update.,INFRASTRUCTURE,LOW
+Customer ticket: Invoice PDF export shows duplicate CGST tax line item in summary Started after today update.,BILLING,MEDIUM
+Customer ticket: Customer charged twice on credit card for monthly SaaS subscription Started after today update.,BILLING,CRITICAL
+Customer ticket: Payment gateway webhook failed to mark enterprise invoice as paid Started after today update.,BILLING,HIGH
+Customer ticket: Need updated GSTIN number added to our quarterly billing receipt Started after today update.,BILLING,LOW
+Customer ticket: Refund request for accidental annual plan renewal processed today Started after today update.,BILLING,HIGH
+Customer ticket: Downloadable CSV billing statement missing currency symbol column Started after today update.,BILLING,LOW
+Customer ticket: Application crashes with NullPointerException when uploading empty CSV Started after today update.,BUG,HIGH
+Customer ticket: Dashboard chart fails to render when date filter spans across year Started after today update.,BUG,MEDIUM
+Customer ticket: Export button freezes browser tab on tables with over 1000 rows Started after today update.,BUG,HIGH
+Customer ticket: Dark mode toggle resets back to light theme after page refresh Started after today update.,BUG,LOW
+Customer ticket: Notification bell badge count does not clear after reading alerts Started after today update.,BUG,LOW
+Customer ticket: Search bar ignores special characters when filtering ticket titles Started after today update.,BUG,MEDIUM
+Customer ticket: How do I update my profile display name and notification preferences Started after today update.,GENERAL,LOW
+Customer ticket: Question about upcoming holiday support hours and SLA coverage Started after today update.,GENERAL,LOW
+Customer ticket: Requesting product documentation PDF for new team members Started after today update.,GENERAL,LOW
+Customer ticket: Can we schedule a 15 minute walkthrough of the reporting dashboard Started after today update.,GENERAL,MEDIUM
+Customer ticket: Feedback on keyboard shortcuts and accessibility in ticket table Started after today update.,GENERAL,LOW
+Customer ticket: VPN keeps disconnecting every 5 minutes with DNS timeout error Needs quick triage.,NETWORK,CRITICAL
+Customer ticket: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Needs quick triage.,NETWORK,HIGH
+Customer ticket: Cannot reach internal staging server over office WiFi or VPN Needs quick triage.,NETWORK,HIGH
+Customer ticket: Slow packet loss and high latency on branch office firewall gateway Needs quick triage.,NETWORK,MEDIUM
+Customer ticket: SSL certificate warning when connecting to internal proxy server Needs quick triage.,NETWORK,MEDIUM
+Customer ticket: Requesting static IP whitelist for external partner SFTP connection Needs quick triage.,NETWORK,LOW
+Customer ticket: SSO login throws 403 Forbidden immediately after Okta password reset Needs quick triage.,ACCESS,HIGH
+Customer ticket: Account locked out after MFA token failed three times in a row Needs quick triage.,ACCESS,CRITICAL
+Customer ticket: Need admin role permissions granted for production analytics workspace Needs quick triage.,ACCESS,MEDIUM
+Customer ticket: New hire onboarding account cannot sign in to corporate email portal Needs quick triage.,ACCESS,HIGH
+Customer ticket: OAuth token expires every 10 minutes forcing repeated re-authentication Needs quick triage.,ACCESS,MEDIUM
+Customer ticket: Please revoke access for former contractor account from GitHub org Needs quick triage.,ACCESS,LOW
+Customer ticket: Production API latency spike 500 error on /api/v2/reports endpoint Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Customer ticket: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Customer ticket: PostgreSQL database CPU at 95 percent causing connection pool timeout Needs quick triage.,INFRASTRUCTURE,HIGH
+Customer ticket: Docker container fails healthcheck after latest CI/CD deployment Needs quick triage.,INFRASTRUCTURE,HIGH
+Customer ticket: Disk usage alert 85 percent full on log aggregation volume Needs quick triage.,INFRASTRUCTURE,MEDIUM
+Customer ticket: Need staging environment scaled down overnight to save cloud cost Needs quick triage.,INFRASTRUCTURE,LOW
+Customer ticket: Invoice PDF export shows duplicate CGST tax line item in summary Needs quick triage.,BILLING,MEDIUM
+Customer ticket: Customer charged twice on credit card for monthly SaaS subscription Needs quick triage.,BILLING,CRITICAL
+Customer ticket: Payment gateway webhook failed to mark enterprise invoice as paid Needs quick triage.,BILLING,HIGH
+Customer ticket: Need updated GSTIN number added to our quarterly billing receipt Needs quick triage.,BILLING,LOW
+Customer ticket: Refund request for accidental annual plan renewal processed today Needs quick triage.,BILLING,HIGH
+Customer ticket: Downloadable CSV billing statement missing currency symbol column Needs quick triage.,BILLING,LOW
+Customer ticket: Application crashes with NullPointerException when uploading empty CSV Needs quick triage.,BUG,HIGH
+Customer ticket: Dashboard chart fails to render when date filter spans across year Needs quick triage.,BUG,MEDIUM
+Customer ticket: Export button freezes browser tab on tables with over 1000 rows Needs quick triage.,BUG,HIGH
+Customer ticket: Dark mode toggle resets back to light theme after page refresh Needs quick triage.,BUG,LOW
+Customer ticket: Notification bell badge count does not clear after reading alerts Needs quick triage.,BUG,LOW
+Customer ticket: Search bar ignores special characters when filtering ticket titles Needs quick triage.,BUG,MEDIUM
+Customer ticket: How do I update my profile display name and notification preferences Needs quick triage.,GENERAL,LOW
+Customer ticket: Question about upcoming holiday support hours and SLA coverage Needs quick triage.,GENERAL,LOW
+Customer ticket: Requesting product documentation PDF for new team members Needs quick triage.,GENERAL,LOW
+Customer ticket: Can we schedule a 15 minute walkthrough of the reporting dashboard Needs quick triage.,GENERAL,MEDIUM
+Customer ticket: Feedback on keyboard shortcuts and accessibility in ticket table Needs quick triage.,GENERAL,LOW
+Follow-up: VPN keeps disconnecting every 5 minutes with DNS timeout error,NETWORK,CRITICAL
+Follow-up: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep,NETWORK,HIGH
+Follow-up: Cannot reach internal staging server over office WiFi or VPN,NETWORK,HIGH
+Follow-up: Slow packet loss and high latency on branch office firewall gateway,NETWORK,MEDIUM
+Follow-up: SSL certificate warning when connecting to internal proxy server,NETWORK,MEDIUM
+Follow-up: Requesting static IP whitelist for external partner SFTP connection,NETWORK,LOW
+Follow-up: SSO login throws 403 Forbidden immediately after Okta password reset,ACCESS,HIGH
+Follow-up: Account locked out after MFA token failed three times in a row,ACCESS,CRITICAL
+Follow-up: Need admin role permissions granted for production analytics workspace,ACCESS,MEDIUM
+Follow-up: New hire onboarding account cannot sign in to corporate email portal,ACCESS,HIGH
+Follow-up: OAuth token expires every 10 minutes forcing repeated re-authentication,ACCESS,MEDIUM
+Follow-up: Please revoke access for former contractor account from GitHub org,ACCESS,LOW
+Follow-up: Production API latency spike 500 error on /api/v2/reports endpoint,INFRASTRUCTURE,CRITICAL
+Follow-up: Kubernetes pod crashing with OutOfMemoryError on worker node 3,INFRASTRUCTURE,CRITICAL
+Follow-up: PostgreSQL database CPU at 95 percent causing connection pool timeout,INFRASTRUCTURE,HIGH
+Follow-up: Docker container fails healthcheck after latest CI/CD deployment,INFRASTRUCTURE,HIGH
+Follow-up: Disk usage alert 85 percent full on log aggregation volume,INFRASTRUCTURE,MEDIUM
+Follow-up: Need staging environment scaled down overnight to save cloud cost,INFRASTRUCTURE,LOW
+Follow-up: Invoice PDF export shows duplicate CGST tax line item in summary,BILLING,MEDIUM
+Follow-up: Customer charged twice on credit card for monthly SaaS subscription,BILLING,CRITICAL
+Follow-up: Payment gateway webhook failed to mark enterprise invoice as paid,BILLING,HIGH
+Follow-up: Need updated GSTIN number added to our quarterly billing receipt,BILLING,LOW
+Follow-up: Refund request for accidental annual plan renewal processed today,BILLING,HIGH
+Follow-up: Downloadable CSV billing statement missing currency symbol column,BILLING,LOW
+Follow-up: Application crashes with NullPointerException when uploading empty CSV,BUG,HIGH
+Follow-up: Dashboard chart fails to render when date filter spans across year,BUG,MEDIUM
+Follow-up: Export button freezes browser tab on tables with over 1000 rows,BUG,HIGH
+Follow-up: Dark mode toggle resets back to light theme after page refresh,BUG,LOW
+Follow-up: Notification bell badge count does not clear after reading alerts,BUG,LOW
+Follow-up: Search bar ignores special characters when filtering ticket titles,BUG,MEDIUM
+Follow-up: How do I update my profile display name and notification preferences,GENERAL,LOW
+Follow-up: Question about upcoming holiday support hours and SLA coverage,GENERAL,LOW
+Follow-up: Requesting product documentation PDF for new team members,GENERAL,LOW
+Follow-up: Can we schedule a 15 minute walkthrough of the reporting dashboard,GENERAL,MEDIUM
+Follow-up: Feedback on keyboard shortcuts and accessibility in ticket table,GENERAL,LOW
+Follow-up: VPN keeps disconnecting every 5 minutes with DNS timeout error Affecting multiple users.,NETWORK,CRITICAL
+Follow-up: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Affecting multiple users.,NETWORK,HIGH
+Follow-up: Cannot reach internal staging server over office WiFi or VPN Affecting multiple users.,NETWORK,HIGH
+Follow-up: Slow packet loss and high latency on branch office firewall gateway Affecting multiple users.,NETWORK,MEDIUM
+Follow-up: SSL certificate warning when connecting to internal proxy server Affecting multiple users.,NETWORK,MEDIUM
+Follow-up: Requesting static IP whitelist for external partner SFTP connection Affecting multiple users.,NETWORK,LOW
+Follow-up: SSO login throws 403 Forbidden immediately after Okta password reset Affecting multiple users.,ACCESS,HIGH
+Follow-up: Account locked out after MFA token failed three times in a row Affecting multiple users.,ACCESS,CRITICAL
+Follow-up: Need admin role permissions granted for production analytics workspace Affecting multiple users.,ACCESS,MEDIUM
+Follow-up: New hire onboarding account cannot sign in to corporate email portal Affecting multiple users.,ACCESS,HIGH
+Follow-up: OAuth token expires every 10 minutes forcing repeated re-authentication Affecting multiple users.,ACCESS,MEDIUM
+Follow-up: Please revoke access for former contractor account from GitHub org Affecting multiple users.,ACCESS,LOW
+Follow-up: Production API latency spike 500 error on /api/v2/reports endpoint Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Follow-up: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Affecting multiple users.,INFRASTRUCTURE,CRITICAL
+Follow-up: PostgreSQL database CPU at 95 percent causing connection pool timeout Affecting multiple users.,INFRASTRUCTURE,HIGH
+Follow-up: Docker container fails healthcheck after latest CI/CD deployment Affecting multiple users.,INFRASTRUCTURE,HIGH
+Follow-up: Disk usage alert 85 percent full on log aggregation volume Affecting multiple users.,INFRASTRUCTURE,MEDIUM
+Follow-up: Need staging environment scaled down overnight to save cloud cost Affecting multiple users.,INFRASTRUCTURE,LOW
+Follow-up: Invoice PDF export shows duplicate CGST tax line item in summary Affecting multiple users.,BILLING,MEDIUM
+Follow-up: Customer charged twice on credit card for monthly SaaS subscription Affecting multiple users.,BILLING,CRITICAL
+Follow-up: Payment gateway webhook failed to mark enterprise invoice as paid Affecting multiple users.,BILLING,HIGH
+Follow-up: Need updated GSTIN number added to our quarterly billing receipt Affecting multiple users.,BILLING,LOW
+Follow-up: Refund request for accidental annual plan renewal processed today Affecting multiple users.,BILLING,HIGH
+Follow-up: Downloadable CSV billing statement missing currency symbol column Affecting multiple users.,BILLING,LOW
+Follow-up: Application crashes with NullPointerException when uploading empty CSV Affecting multiple users.,BUG,HIGH
+Follow-up: Dashboard chart fails to render when date filter spans across year Affecting multiple users.,BUG,MEDIUM
+Follow-up: Export button freezes browser tab on tables with over 1000 rows Affecting multiple users.,BUG,HIGH
+Follow-up: Dark mode toggle resets back to light theme after page refresh Affecting multiple users.,BUG,LOW
+Follow-up: Notification bell badge count does not clear after reading alerts Affecting multiple users.,BUG,LOW
+Follow-up: Search bar ignores special characters when filtering ticket titles Affecting multiple users.,BUG,MEDIUM
+Follow-up: How do I update my profile display name and notification preferences Affecting multiple users.,GENERAL,LOW
+Follow-up: Question about upcoming holiday support hours and SLA coverage Affecting multiple users.,GENERAL,LOW
+Follow-up: Requesting product documentation PDF for new team members Affecting multiple users.,GENERAL,LOW
+Follow-up: Can we schedule a 15 minute walkthrough of the reporting dashboard Affecting multiple users.,GENERAL,MEDIUM
+Follow-up: Feedback on keyboard shortcuts and accessibility in ticket table Affecting multiple users.,GENERAL,LOW
+Follow-up: VPN keeps disconnecting every 5 minutes with DNS timeout error Reproducible on Chrome.,NETWORK,CRITICAL
+Follow-up: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Reproducible on Chrome.,NETWORK,HIGH
+Follow-up: Cannot reach internal staging server over office WiFi or VPN Reproducible on Chrome.,NETWORK,HIGH
+Follow-up: Slow packet loss and high latency on branch office firewall gateway Reproducible on Chrome.,NETWORK,MEDIUM
+Follow-up: SSL certificate warning when connecting to internal proxy server Reproducible on Chrome.,NETWORK,MEDIUM
+Follow-up: Requesting static IP whitelist for external partner SFTP connection Reproducible on Chrome.,NETWORK,LOW
+Follow-up: SSO login throws 403 Forbidden immediately after Okta password reset Reproducible on Chrome.,ACCESS,HIGH
+Follow-up: Account locked out after MFA token failed three times in a row Reproducible on Chrome.,ACCESS,CRITICAL
+Follow-up: Need admin role permissions granted for production analytics workspace Reproducible on Chrome.,ACCESS,MEDIUM
+Follow-up: New hire onboarding account cannot sign in to corporate email portal Reproducible on Chrome.,ACCESS,HIGH
+Follow-up: OAuth token expires every 10 minutes forcing repeated re-authentication Reproducible on Chrome.,ACCESS,MEDIUM
+Follow-up: Please revoke access for former contractor account from GitHub org Reproducible on Chrome.,ACCESS,LOW
+Follow-up: Production API latency spike 500 error on /api/v2/reports endpoint Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Follow-up: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Reproducible on Chrome.,INFRASTRUCTURE,CRITICAL
+Follow-up: PostgreSQL database CPU at 95 percent causing connection pool timeout Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Follow-up: Docker container fails healthcheck after latest CI/CD deployment Reproducible on Chrome.,INFRASTRUCTURE,HIGH
+Follow-up: Disk usage alert 85 percent full on log aggregation volume Reproducible on Chrome.,INFRASTRUCTURE,MEDIUM
+Follow-up: Need staging environment scaled down overnight to save cloud cost Reproducible on Chrome.,INFRASTRUCTURE,LOW
+Follow-up: Invoice PDF export shows duplicate CGST tax line item in summary Reproducible on Chrome.,BILLING,MEDIUM
+Follow-up: Customer charged twice on credit card for monthly SaaS subscription Reproducible on Chrome.,BILLING,CRITICAL
+Follow-up: Payment gateway webhook failed to mark enterprise invoice as paid Reproducible on Chrome.,BILLING,HIGH
+Follow-up: Need updated GSTIN number added to our quarterly billing receipt Reproducible on Chrome.,BILLING,LOW
+Follow-up: Refund request for accidental annual plan renewal processed today Reproducible on Chrome.,BILLING,HIGH
+Follow-up: Downloadable CSV billing statement missing currency symbol column Reproducible on Chrome.,BILLING,LOW
+Follow-up: Application crashes with NullPointerException when uploading empty CSV Reproducible on Chrome.,BUG,HIGH
+Follow-up: Dashboard chart fails to render when date filter spans across year Reproducible on Chrome.,BUG,MEDIUM
+Follow-up: Export button freezes browser tab on tables with over 1000 rows Reproducible on Chrome.,BUG,HIGH
+Follow-up: Dark mode toggle resets back to light theme after page refresh Reproducible on Chrome.,BUG,LOW
+Follow-up: Notification bell badge count does not clear after reading alerts Reproducible on Chrome.,BUG,LOW
+Follow-up: Search bar ignores special characters when filtering ticket titles Reproducible on Chrome.,BUG,MEDIUM
+Follow-up: How do I update my profile display name and notification preferences Reproducible on Chrome.,GENERAL,LOW
+Follow-up: Question about upcoming holiday support hours and SLA coverage Reproducible on Chrome.,GENERAL,LOW
+Follow-up: Requesting product documentation PDF for new team members Reproducible on Chrome.,GENERAL,LOW
+Follow-up: Can we schedule a 15 minute walkthrough of the reporting dashboard Reproducible on Chrome.,GENERAL,MEDIUM
+Follow-up: Feedback on keyboard shortcuts and accessibility in ticket table Reproducible on Chrome.,GENERAL,LOW
+Follow-up: VPN keeps disconnecting every 5 minutes with DNS timeout error Client demo soon.,NETWORK,CRITICAL
+Follow-up: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Client demo soon.,NETWORK,HIGH
+Follow-up: Cannot reach internal staging server over office WiFi or VPN Client demo soon.,NETWORK,HIGH
+Follow-up: Slow packet loss and high latency on branch office firewall gateway Client demo soon.,NETWORK,MEDIUM
+Follow-up: SSL certificate warning when connecting to internal proxy server Client demo soon.,NETWORK,MEDIUM
+Follow-up: Requesting static IP whitelist for external partner SFTP connection Client demo soon.,NETWORK,LOW
+Follow-up: SSO login throws 403 Forbidden immediately after Okta password reset Client demo soon.,ACCESS,HIGH
+Follow-up: Account locked out after MFA token failed three times in a row Client demo soon.,ACCESS,CRITICAL
+Follow-up: Need admin role permissions granted for production analytics workspace Client demo soon.,ACCESS,MEDIUM
+Follow-up: New hire onboarding account cannot sign in to corporate email portal Client demo soon.,ACCESS,HIGH
+Follow-up: OAuth token expires every 10 minutes forcing repeated re-authentication Client demo soon.,ACCESS,MEDIUM
+Follow-up: Please revoke access for former contractor account from GitHub org Client demo soon.,ACCESS,LOW
+Follow-up: Production API latency spike 500 error on /api/v2/reports endpoint Client demo soon.,INFRASTRUCTURE,CRITICAL
+Follow-up: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Client demo soon.,INFRASTRUCTURE,CRITICAL
+Follow-up: PostgreSQL database CPU at 95 percent causing connection pool timeout Client demo soon.,INFRASTRUCTURE,HIGH
+Follow-up: Docker container fails healthcheck after latest CI/CD deployment Client demo soon.,INFRASTRUCTURE,HIGH
+Follow-up: Disk usage alert 85 percent full on log aggregation volume Client demo soon.,INFRASTRUCTURE,MEDIUM
+Follow-up: Need staging environment scaled down overnight to save cloud cost Client demo soon.,INFRASTRUCTURE,LOW
+Follow-up: Invoice PDF export shows duplicate CGST tax line item in summary Client demo soon.,BILLING,MEDIUM
+Follow-up: Customer charged twice on credit card for monthly SaaS subscription Client demo soon.,BILLING,CRITICAL
+Follow-up: Payment gateway webhook failed to mark enterprise invoice as paid Client demo soon.,BILLING,HIGH
+Follow-up: Need updated GSTIN number added to our quarterly billing receipt Client demo soon.,BILLING,LOW
+Follow-up: Refund request for accidental annual plan renewal processed today Client demo soon.,BILLING,HIGH
+Follow-up: Downloadable CSV billing statement missing currency symbol column Client demo soon.,BILLING,LOW
+Follow-up: Application crashes with NullPointerException when uploading empty CSV Client demo soon.,BUG,HIGH
+Follow-up: Dashboard chart fails to render when date filter spans across year Client demo soon.,BUG,MEDIUM
+Follow-up: Export button freezes browser tab on tables with over 1000 rows Client demo soon.,BUG,HIGH
+Follow-up: Dark mode toggle resets back to light theme after page refresh Client demo soon.,BUG,LOW
+Follow-up: Notification bell badge count does not clear after reading alerts Client demo soon.,BUG,LOW
+Follow-up: Search bar ignores special characters when filtering ticket titles Client demo soon.,BUG,MEDIUM
+Follow-up: How do I update my profile display name and notification preferences Client demo soon.,GENERAL,LOW
+Follow-up: Question about upcoming holiday support hours and SLA coverage Client demo soon.,GENERAL,LOW
+Follow-up: Requesting product documentation PDF for new team members Client demo soon.,GENERAL,LOW
+Follow-up: Can we schedule a 15 minute walkthrough of the reporting dashboard Client demo soon.,GENERAL,MEDIUM
+Follow-up: Feedback on keyboard shortcuts and accessibility in ticket table Client demo soon.,GENERAL,LOW
+Production alert: VPN keeps disconnecting every 5 minutes with DNS timeout error Please assist ASAP.,NETWORK,CRITICAL
+Production alert: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Please assist ASAP.,NETWORK,HIGH
+Production alert: Cannot reach internal staging server over office WiFi or VPN Please assist ASAP.,NETWORK,HIGH
+Production alert: Slow packet loss and high latency on branch office firewall gateway Please assist ASAP.,NETWORK,MEDIUM
+Production alert: SSL certificate warning when connecting to internal proxy server Please assist ASAP.,NETWORK,MEDIUM
+Production alert: Requesting static IP whitelist for external partner SFTP connection Please assist ASAP.,NETWORK,LOW
+Production alert: SSO login throws 403 Forbidden immediately after Okta password reset Please assist ASAP.,ACCESS,HIGH
+Production alert: Account locked out after MFA token failed three times in a row Please assist ASAP.,ACCESS,CRITICAL
+Production alert: Need admin role permissions granted for production analytics workspace Please assist ASAP.,ACCESS,MEDIUM
+Production alert: New hire onboarding account cannot sign in to corporate email portal Please assist ASAP.,ACCESS,HIGH
+Production alert: OAuth token expires every 10 minutes forcing repeated re-authentication Please assist ASAP.,ACCESS,MEDIUM
+Production alert: Please revoke access for former contractor account from GitHub org Please assist ASAP.,ACCESS,LOW
+Production alert: Production API latency spike 500 error on /api/v2/reports endpoint Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Production alert: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Please assist ASAP.,INFRASTRUCTURE,CRITICAL
+Production alert: PostgreSQL database CPU at 95 percent causing connection pool timeout Please assist ASAP.,INFRASTRUCTURE,HIGH
+Production alert: Docker container fails healthcheck after latest CI/CD deployment Please assist ASAP.,INFRASTRUCTURE,HIGH
+Production alert: Disk usage alert 85 percent full on log aggregation volume Please assist ASAP.,INFRASTRUCTURE,MEDIUM
+Production alert: Need staging environment scaled down overnight to save cloud cost Please assist ASAP.,INFRASTRUCTURE,LOW
+Production alert: Invoice PDF export shows duplicate CGST tax line item in summary Please assist ASAP.,BILLING,MEDIUM
+Production alert: Customer charged twice on credit card for monthly SaaS subscription Please assist ASAP.,BILLING,CRITICAL
+Production alert: Payment gateway webhook failed to mark enterprise invoice as paid Please assist ASAP.,BILLING,HIGH
+Production alert: Need updated GSTIN number added to our quarterly billing receipt Please assist ASAP.,BILLING,LOW
+Production alert: Refund request for accidental annual plan renewal processed today Please assist ASAP.,BILLING,HIGH
+Production alert: Downloadable CSV billing statement missing currency symbol column Please assist ASAP.,BILLING,LOW
+Production alert: Application crashes with NullPointerException when uploading empty CSV Please assist ASAP.,BUG,HIGH
+Production alert: Dashboard chart fails to render when date filter spans across year Please assist ASAP.,BUG,MEDIUM
+Production alert: Export button freezes browser tab on tables with over 1000 rows Please assist ASAP.,BUG,HIGH
+Production alert: Dark mode toggle resets back to light theme after page refresh Please assist ASAP.,BUG,LOW
+Production alert: Notification bell badge count does not clear after reading alerts Please assist ASAP.,BUG,LOW
+Production alert: Search bar ignores special characters when filtering ticket titles Please assist ASAP.,BUG,MEDIUM
+Production alert: How do I update my profile display name and notification preferences Please assist ASAP.,GENERAL,LOW
+Production alert: Question about upcoming holiday support hours and SLA coverage Please assist ASAP.,GENERAL,LOW
+Production alert: Requesting product documentation PDF for new team members Please assist ASAP.,GENERAL,LOW
+Production alert: Can we schedule a 15 minute walkthrough of the reporting dashboard Please assist ASAP.,GENERAL,MEDIUM
+Production alert: Feedback on keyboard shortcuts and accessibility in ticket table Please assist ASAP.,GENERAL,LOW
+Production alert: VPN keeps disconnecting every 5 minutes with DNS timeout error Started after today update.,NETWORK,CRITICAL
+Production alert: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Started after today update.,NETWORK,HIGH
+Production alert: Cannot reach internal staging server over office WiFi or VPN Started after today update.,NETWORK,HIGH
+Production alert: Slow packet loss and high latency on branch office firewall gateway Started after today update.,NETWORK,MEDIUM
+Production alert: SSL certificate warning when connecting to internal proxy server Started after today update.,NETWORK,MEDIUM
+Production alert: Requesting static IP whitelist for external partner SFTP connection Started after today update.,NETWORK,LOW
+Production alert: SSO login throws 403 Forbidden immediately after Okta password reset Started after today update.,ACCESS,HIGH
+Production alert: Account locked out after MFA token failed three times in a row Started after today update.,ACCESS,CRITICAL
+Production alert: Need admin role permissions granted for production analytics workspace Started after today update.,ACCESS,MEDIUM
+Production alert: New hire onboarding account cannot sign in to corporate email portal Started after today update.,ACCESS,HIGH
+Production alert: OAuth token expires every 10 minutes forcing repeated re-authentication Started after today update.,ACCESS,MEDIUM
+Production alert: Please revoke access for former contractor account from GitHub org Started after today update.,ACCESS,LOW
+Production alert: Production API latency spike 500 error on /api/v2/reports endpoint Started after today update.,INFRASTRUCTURE,CRITICAL
+Production alert: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Started after today update.,INFRASTRUCTURE,CRITICAL
+Production alert: PostgreSQL database CPU at 95 percent causing connection pool timeout Started after today update.,INFRASTRUCTURE,HIGH
+Production alert: Docker container fails healthcheck after latest CI/CD deployment Started after today update.,INFRASTRUCTURE,HIGH
+Production alert: Disk usage alert 85 percent full on log aggregation volume Started after today update.,INFRASTRUCTURE,MEDIUM
+Production alert: Need staging environment scaled down overnight to save cloud cost Started after today update.,INFRASTRUCTURE,LOW
+Production alert: Invoice PDF export shows duplicate CGST tax line item in summary Started after today update.,BILLING,MEDIUM
+Production alert: Customer charged twice on credit card for monthly SaaS subscription Started after today update.,BILLING,CRITICAL
+Production alert: Payment gateway webhook failed to mark enterprise invoice as paid Started after today update.,BILLING,HIGH
+Production alert: Need updated GSTIN number added to our quarterly billing receipt Started after today update.,BILLING,LOW
+Production alert: Refund request for accidental annual plan renewal processed today Started after today update.,BILLING,HIGH
+Production alert: Downloadable CSV billing statement missing currency symbol column Started after today update.,BILLING,LOW
+Production alert: Application crashes with NullPointerException when uploading empty CSV Started after today update.,BUG,HIGH
+Production alert: Dashboard chart fails to render when date filter spans across year Started after today update.,BUG,MEDIUM
+Production alert: Export button freezes browser tab on tables with over 1000 rows Started after today update.,BUG,HIGH
+Production alert: Dark mode toggle resets back to light theme after page refresh Started after today update.,BUG,LOW
+Production alert: Notification bell badge count does not clear after reading alerts Started after today update.,BUG,LOW
+Production alert: Search bar ignores special characters when filtering ticket titles Started after today update.,BUG,MEDIUM
+Production alert: How do I update my profile display name and notification preferences Started after today update.,GENERAL,LOW
+Production alert: Question about upcoming holiday support hours and SLA coverage Started after today update.,GENERAL,LOW
+Production alert: Requesting product documentation PDF for new team members Started after today update.,GENERAL,LOW
+Production alert: Can we schedule a 15 minute walkthrough of the reporting dashboard Started after today update.,GENERAL,MEDIUM
+Production alert: Feedback on keyboard shortcuts and accessibility in ticket table Started after today update.,GENERAL,LOW
+Production alert: VPN keeps disconnecting every 5 minutes with DNS timeout error Needs quick triage.,NETWORK,CRITICAL
+Production alert: Corporate WireGuard VPN tunnel drops on Windows 11 after sleep Needs quick triage.,NETWORK,HIGH
+Production alert: Cannot reach internal staging server over office WiFi or VPN Needs quick triage.,NETWORK,HIGH
+Production alert: Slow packet loss and high latency on branch office firewall gateway Needs quick triage.,NETWORK,MEDIUM
+Production alert: SSL certificate warning when connecting to internal proxy server Needs quick triage.,NETWORK,MEDIUM
+Production alert: Requesting static IP whitelist for external partner SFTP connection Needs quick triage.,NETWORK,LOW
+Production alert: SSO login throws 403 Forbidden immediately after Okta password reset Needs quick triage.,ACCESS,HIGH
+Production alert: Account locked out after MFA token failed three times in a row Needs quick triage.,ACCESS,CRITICAL
+Production alert: Need admin role permissions granted for production analytics workspace Needs quick triage.,ACCESS,MEDIUM
+Production alert: New hire onboarding account cannot sign in to corporate email portal Needs quick triage.,ACCESS,HIGH
+Production alert: OAuth token expires every 10 minutes forcing repeated re-authentication Needs quick triage.,ACCESS,MEDIUM
+Production alert: Please revoke access for former contractor account from GitHub org Needs quick triage.,ACCESS,LOW
+Production alert: Production API latency spike 500 error on /api/v2/reports endpoint Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Production alert: Kubernetes pod crashing with OutOfMemoryError on worker node 3 Needs quick triage.,INFRASTRUCTURE,CRITICAL
+Production alert: PostgreSQL database CPU at 95 percent causing connection pool timeout Needs quick triage.,INFRASTRUCTURE,HIGH
+Production alert: Docker container fails healthcheck after latest CI/CD deployment Needs quick triage.,INFRASTRUCTURE,HIGH
+Production alert: Disk usage alert 85 percent full on log aggregation volume Needs quick triage.,INFRASTRUCTURE,MEDIUM
+Production alert: Need staging environment scaled down overnight to save cloud cost Needs quick triage.,INFRASTRUCTURE,LOW
+Production alert: Invoice PDF export shows duplicate CGST tax line item in summary Needs quick triage.,BILLING,MEDIUM
+Production alert: Customer charged twice on credit card for monthly SaaS subscription Needs quick triage.,BILLING,CRITICAL
+Production alert: Payment gateway webhook failed to mark enterprise invoice as paid Needs quick triage.,BILLING,HIGH
+Production alert: Need updated GSTIN number added to our quarterly billing receipt Needs quick triage.,BILLING,LOW
+Production alert: Refund request for accidental annual plan renewal processed today Needs quick triage.,BILLING,HIGH
+Production alert: Downloadable CSV billing statement missing currency symbol column Needs quick triage.,BILLING,LOW
+Production alert: Application crashes with NullPointerException when uploading empty CSV Needs quick triage.,BUG,HIGH
+Production alert: Dashboard chart fails to render when date filter spans across year Needs quick triage.,BUG,MEDIUM
+Production alert: Export button freezes browser tab on tables with over 1000 rows Needs quick triage.,BUG,HIGH
+Production alert: Dark mode toggle resets back to light theme after page refresh Needs quick triage.,BUG,LOW
+Production alert: Notification bell badge count does not clear after reading alerts Needs quick triage.,BUG,LOW
+Production alert: Search bar ignores special characters when filtering ticket titles Needs quick triage.,BUG,MEDIUM
+Production alert: How do I update my profile display name and notification preferences Needs quick triage.,GENERAL,LOW
+Production alert: Question about upcoming holiday support hours and SLA coverage Needs quick triage.,GENERAL,LOW
+Production alert: Requesting product documentation PDF for new team members Needs quick triage.,GENERAL,LOW
+Production alert: Can we schedule a 15 minute walkthrough of the reporting dashboard Needs quick triage.,GENERAL,MEDIUM
+Production alert: Feedback on keyboard shortcuts and accessibility in ticket table Needs quick triage.,GENERAL,LOW

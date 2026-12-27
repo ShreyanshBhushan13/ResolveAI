@@ -103,7 +103,7 @@ export default function AuthView({ onAuthSuccess }) {
   }
 
   return (
-    <div className="min-h-screen bg-obsidian-950 flex flex-col lg:flex-row">
+    <div className="min-h-dvh lg:h-dvh lg:overflow-hidden bg-obsidian-950 flex flex-col lg:flex-row">
       {/* Left Hero Panel */}
       <div className="relative lg:w-1/2 p-8 lg:p-14 flex flex-col justify-between overflow-hidden border-b lg:border-b-0 lg:border-r border-white/10 bg-gradient-to-br from-obsidian-900 via-obsidian-950 to-indigo-950/30">
         <div className="absolute -top-24 -left-24 h-80 w-80 rounded-full bg-indigo-600/20 blur-3xl pointer-events-none" />

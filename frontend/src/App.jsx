@@ -655,7 +655,7 @@ export default function App() {
           </div>
         </header>
 
-        <main className="flex-1 overflow-y-auto">
+        <main className="flex-1 overflow-y-auto overscroll-none">
           <div className="p-4 sm:p-6 space-y-5 sm:space-y-6 max-w-7xl w-full mx-auto">
           {activeTab === 'dashboard' && user.role !== 'USER' ? (
             <DashboardOverview

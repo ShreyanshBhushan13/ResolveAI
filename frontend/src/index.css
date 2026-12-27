@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  html,
+  body {
+    overscroll-behavior: none;
+  }
   ::-webkit-scrollbar {
     width: 6px;
     height: 6px;

@@ -1,11 +1,10 @@
 # ResolveAI — Intelligent Support & Incident Triage Platform
 
-An enterprise B2B SaaS **Support & Incident Triage Platform** built **100% in Java 21 + React (zero Python)**, combining **Spring Boot 3**, **PostgreSQL 16**, **ChromaDB**, **Java Smile ML**, **Gemini Embeddings**, **Groq LLM**, and **Tailwind CSS**.
+An enterprise B2B SaaS **Support & Incident Triage Platform** built **100% in Java 21 + React (zero Python)**, combining **Spring Boot 3**, **MySQL 8**, **ChromaDB**, **Java Smile ML**, **Gemini Embeddings**, **Groq LLM**, and **Tailwind CSS**.
 
 ## Live Demo
 - **Live App (Vercel):** https://resolveai-frontend-mu.vercel.app
 - **Backend API (Render Docker):** https://resolveai-backend-stjf.onrender.com/api/health *(free tier wakes in ~30–50s after inactivity)*
-- **Database:** Neon PostgreSQL 16 (lifetime-free tier)
 - **Demo Accounts:** `admin@resolveai.io`, `agent@resolveai.io`, `user@resolveai.io` (password: `password123`), or click **Demo Access** / **Sign in with Google** on the login screen.
 
 ## Architecture
@@ -13,7 +12,7 @@ An enterprise B2B SaaS **Support & Incident Triage Platform** built **100% in Ja
 ```mermaid
 flowchart LR
     UI["React + Tailwind UI (:5173)"] -->|JWT REST API| API["Spring Boot 3 (:8080)"]
-    API -->|Users, Tickets, Comments| PG["PostgreSQL 16 (:5432)"]
+    API -->|Users, Tickets, Comments| DB["MySQL 8 (:3307)"]
     API -->|Auto-Triage <5ms| ML["Java Smile ML (TF-IDF + Naive Bayes)"]
     API -->|Chunk Overlap + Gemini Embeddings| Chroma["ChromaDB (:8000)"]
     API -->|Grounded Prompt + Top-3 Chunks| Groq["Groq LLM (openai/gpt-oss-20b)"]
@@ -57,7 +56,7 @@ If you run without `GEMINI_API_KEY` and `GROQ_API_KEY`:
 - **Evaluation:** Uses a **stratified 80/20 split** by category (`784` train / `196` test) and reports macro & per-class precision/recall plus a confusion matrix. The `100%` test accuracy reflects clean synthetic templates rather than noisy production tickets.
 
 ## Engineering Tradeoffs & Consistency
-- **Dual-Store Consistency (PostgreSQL + ChromaDB):** PDF metadata and extracted text are saved in PostgreSQL with `IndexingStatus` (`PENDING` → `INDEXED` or `FAILED` + error message). If ChromaDB indexing fails, the record is marked `FAILED` and can be retried via `POST /api/knowledge/documents/{id}/retry` without re-uploading.
+- **Dual-Store Consistency (MySQL + ChromaDB):** PDF metadata and extracted text are saved in MySQL with `IndexingStatus` (`PENDING` → `INDEXED` or `FAILED` + error message). If ChromaDB indexing fails, the record is marked `FAILED` and can be retried via `POST /api/knowledge/documents/{id}/retry` without re-uploading.
 - **Pagination & Query Efficiency:** `/api/tickets/paged` uses Spring Data `JpaSpecificationExecutor` for DB-level filtering (`status`, `priority`, `category`, `assignedToMe`, `q`) and pagination (`page`, `size`), and admin user deletion uses targeted FK queries instead of loading full tables.
 - **Weak Retrieval Guardrail:** ChromaDB vector search enforces a `58%` minimum similarity threshold; if no chunks qualify, RAG declines to hallucinate and returns a grounded fallback message without calling Groq.
 

@@ -1,20 +1,21 @@
 services:
-  postgres:
-    image: postgres:16-alpine
-    container_name: resolveai-postgres
+  mysql:
+    image: mysql:8.0
+    container_name: resolveai-mysql
     environment:
-      POSTGRES_DB: ${POSTGRES_DB:-resolveai}
-      POSTGRES_USER: ${POSTGRES_USER:-resolveai}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-resolveai}
+      MYSQL_DATABASE: ${MYSQL_DB:-resolveai}
+      MYSQL_USER: ${MYSQL_USER:-resolveai}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-resolveai}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-resolveai_root}
     ports:
-      - "5432:5432"
+      - "3307:3306"
     volumes:
-      - postgres_data:/var/lib/postgresql/data
+      - mysql_data:/var/lib/mysql
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-resolveai} -d ${POSTGRES_DB:-resolveai}"]
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD"]
       interval: 5s
       timeout: 5s
-      retries: 5
+      retries: 10
 
   chromadb:
     image: chromadb/chroma:latest
@@ -28,5 +29,5 @@ services:
       - chroma_data:/chroma/chroma
 
 volumes:
-  postgres_data:
+  mysql_data:
   chroma_data:

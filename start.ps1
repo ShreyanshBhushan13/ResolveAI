@@ -4,24 +4,24 @@ $RootDir = $PSScriptRoot
 $BackendDir = Join-Path $RootDir "backend"
 $FrontendDir = Join-Path $RootDir "frontend"
 
-Write-Host "1/4 Starting PostgreSQL & ChromaDB (Docker)..." -ForegroundColor Cyan
+Write-Host "1/4 Starting MySQL & ChromaDB (Docker)..." -ForegroundColor Cyan
 Set-Location $RootDir
 docker compose up -d
 
-Write-Host "Waiting for PostgreSQL (:5432) and ChromaDB (:8000)..." -ForegroundColor Yellow
-$pgReady = $false
-for ($i = 0; $i -lt 30; $i++) {
+Write-Host "Waiting for MySQL (:3307) and ChromaDB (:8000)..." -ForegroundColor Yellow
+$dbReady = $false
+for ($i = 0; $i -lt 45; $i++) {
     try {
-        $tcp = New-Object System.Net.Sockets.TcpClient("127.0.0.1", 5432)
+        $tcp = New-Object System.Net.Sockets.TcpClient("127.0.0.1", 3307)
         $tcp.Close()
-        $pgReady = $true
+        $dbReady = $true
         break
     } catch {
         Start-Sleep -Seconds 1
     }
 }
-if (-not $pgReady) {
-    Write-Host "PostgreSQL did not become ready on :5432." -ForegroundColor Red
+if (-not $dbReady) {
+    Write-Host "MySQL did not become ready on :3307." -ForegroundColor Red
     exit 1
 }
 

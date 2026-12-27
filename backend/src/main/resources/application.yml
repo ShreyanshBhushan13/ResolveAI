@@ -7,9 +7,9 @@ spring:
   config:
     import: optional:file:../.env[.properties],optional:file:.env[.properties]
   datasource:
-    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:resolveai}
-    username: ${POSTGRES_USER:resolveai}
-    password: ${POSTGRES_PASSWORD:resolveai}
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3307}/${MYSQL_DB:resolveai}?useSSL=${MYSQL_SSL:false}&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${MYSQL_USER:resolveai}
+    password: ${MYSQL_PASSWORD:resolveai}
   flyway:
     enabled: true
     baseline-on-migrate: true

@@ -35,7 +35,7 @@ jobs:
         env:
           JWT_SECRET: ci-test-jwt-secret-key-with-at-least-32-chars
           POSTGRES_PASSWORD: resolveai_dev_password
-        run: ./mvnw -B test
+        run: chmod +x mvnw && ./mvnw -B test
 
   frontend-test-and-build:
     runs-on: ubuntu-latest

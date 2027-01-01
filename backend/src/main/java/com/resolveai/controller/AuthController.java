@@ -3,6 +3,7 @@ package com.resolveai.controller;
 import com.resolveai.dto.AuthDtos.*;
 import com.resolveai.model.User;
 import com.resolveai.service.AuthService;
+import jakarta.servlet.http.HttpServletRequest;
 import jakarta.validation.Valid;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
@@ -23,8 +24,12 @@ public class AuthController {
     }
 
     @PostMapping("/login")
-    public AuthResponse login(@Valid @RequestBody LoginRequest request) {
-        return authService.login(request);
+    public AuthResponse login(@Valid @RequestBody LoginRequest request, HttpServletRequest httpRequest) {
+        String forwarded = httpRequest.getHeader("X-Forwarded-For");
+        String clientIp = (forwarded != null && !forwarded.isBlank())
+                ? forwarded.split(",")[0].trim()
+                : httpRequest.getRemoteAddr();
+        return authService.login(request, clientIp);
     }
 
     @PostMapping("/google")

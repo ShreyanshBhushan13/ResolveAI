@@ -171,9 +171,9 @@ public class TicketService {
     @Transactional
     public CommentResponse addComment(Long ticketId, AddCommentRequest req, User currentUser) {
         Ticket ticket = getTicketEntity(ticketId, currentUser);
-        TicketComment comment = commentRepository.save(
-                new TicketComment(ticket, currentUser, req.content().trim(), req.aiAssisted())
-        );
+        TicketComment entity = new TicketComment(ticket, currentUser, req.content().trim(), req.aiAssisted());
+        entity.setAiHelpful(req.aiHelpful());
+        TicketComment comment = commentRepository.save(entity);
 
         if (currentUser.getRole() != Role.USER && ticket.getStatus() == TicketStatus.OPEN) {
             ticket.setStatus(TicketStatus.IN_PROGRESS);
@@ -187,6 +187,7 @@ public class TicketService {
                 currentUser.getRole().name(),
                 comment.getContent(),
                 comment.isAiAssisted(),
+                comment.getAiHelpful(),
                 comment.getCreatedAt()
         );
     }
@@ -223,6 +224,7 @@ public class TicketService {
                         c.getAuthor().getRole().name(),
                         c.getContent(),
                         c.isAiAssisted(),
+                        c.getAiHelpful(),
                         c.getCreatedAt()
                 ))
                 .toList();

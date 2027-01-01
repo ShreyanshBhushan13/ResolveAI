@@ -63,6 +63,8 @@ export default function App() {
   const [tickets, setTickets] = useState([]);
   const [stats, setStats] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
+  const [queuePage, setQueuePage] = useState(0);
+  const QUEUE_PAGE_SIZE = 8;
   const [statusFilter, setStatusFilter] = useState('ALL');
   const [priorityFilter, setPriorityFilter] = useState('ALL');
   const [dateFilter, setDateFilter] = useState('ALL');
@@ -221,6 +223,13 @@ export default function App() {
     searchQuery,
     user?.name,
   ]);
+
+  const totalQueuePages = Math.max(1, Math.ceil(filteredTickets.length / QUEUE_PAGE_SIZE));
+  const safeQueuePage = Math.min(queuePage, totalQueuePages - 1);
+  const pagedQueueTickets = filteredTickets.slice(
+    safeQueuePage * QUEUE_PAGE_SIZE,
+    (safeQueuePage + 1) * QUEUE_PAGE_SIZE
+  );
 
   const categoryBreakdown = useMemo(() => {
     const counts = {};
@@ -803,7 +812,7 @@ export default function App() {
                     No tickets match your current filters.
                   </div>
                 ) : (
-                  filteredTickets.map((t) => {
+                  pagedQueueTickets.map((t) => {
                     const lastComment =
                       t.comments?.length > 0 ? t.comments[t.comments.length - 1] : null;
                     const department = DEPARTMENT_MAP[t.category] || 'Support Desk';
@@ -885,6 +894,37 @@ export default function App() {
                   })
                 )}
               </div>
+
+              {filteredTickets.length > QUEUE_PAGE_SIZE && (
+                <div className="flex items-center justify-between px-1 text-xs text-slate-400">
+                  <span>
+                    Showing {safeQueuePage * QUEUE_PAGE_SIZE + 1}–
+                    {Math.min((safeQueuePage + 1) * QUEUE_PAGE_SIZE, filteredTickets.length)} of{' '}
+                    {filteredTickets.length} tickets
+                  </span>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      disabled={safeQueuePage === 0}
+                      onClick={() => setQueuePage((p) => Math.max(0, p - 1))}
+                      className="rounded-lg border border-white/10 bg-obsidian-900 px-3 py-1.5 text-xs text-slate-200 hover:bg-white/5 disabled:opacity-40"
+                    >
+                      Previous
+                    </button>
+                    <span className="text-[11px] text-slate-400">
+                      Page {safeQueuePage + 1} of {totalQueuePages}
+                    </span>
+                    <button
+                      type="button"
+                      disabled={safeQueuePage >= totalQueuePages - 1}
+                      onClick={() => setQueuePage((p) => Math.min(totalQueuePages - 1, p + 1))}
+                      className="rounded-lg border border-white/10 bg-obsidian-900 px-3 py-1.5 text-xs text-slate-200 hover:bg-white/5 disabled:opacity-40"
+                    >
+                      Next
+                    </button>
+                  </div>
+                </div>
+              )}
             </>
           ) : activeTab === 'knowledge' ? (
             <KnowledgeBaseView user={user} />

@@ -8,11 +8,13 @@ import com.resolveai.model.KnowledgeDocument;
 import com.resolveai.model.Ticket;
 import com.resolveai.model.User;
 import com.resolveai.repository.KnowledgeDocumentRepository;
+import io.micrometer.core.instrument.MeterRegistry;
 import org.apache.pdfbox.Loader;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.text.PDFTextStripper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -33,6 +35,9 @@ public class RagService {
     private final GroqService groqService;
     private final KnowledgeDocumentRepository docRepository;
     private final int defaultTopK;
+
+    @Autowired(required = false)
+    private MeterRegistry meterRegistry;
 
     public RagService(
             TextChunker textChunker,
@@ -96,6 +101,9 @@ public class RagService {
             doc.setIndexingError(null);
         } catch (RuntimeException ex) {
             log.warn("ChromaDB indexing failed for doc {}: {}", doc.getId(), ex.getMessage());
+            if (meterRegistry != null) {
+                meterRegistry.counter("resolveai.rag.indexing.failed").increment();
+            }
             doc.setIndexingStatus(IndexingStatus.FAILED);
             String msg = ex.getMessage() != null ? ex.getMessage() : "Vector store indexing failed";
             doc.setIndexingError(msg.length() > 450 ? msg.substring(0, 450) : msg);

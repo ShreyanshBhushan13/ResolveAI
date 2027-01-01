@@ -25,6 +25,9 @@ public class TicketComment {
     @Column(nullable = false)
     private boolean aiAssisted = false;
 
+    @Column
+    private Boolean aiHelpful;
+
     @Column(nullable = false, updatable = false)
     private Instant createdAt = Instant.now();
 
@@ -45,6 +48,8 @@ public class TicketComment {
     public String getContent() { return content; }
     public void setContent(String content) { this.content = content; }
     public boolean isAiAssisted() { return aiAssisted; }
+    public Boolean getAiHelpful() { return aiHelpful; }
+    public void setAiHelpful(Boolean aiHelpful) { this.aiHelpful = aiHelpful; }
     public void setAiAssisted(boolean aiAssisted) { this.aiAssisted = aiAssisted; }
     public Instant getCreatedAt() { return createdAt; }
 }

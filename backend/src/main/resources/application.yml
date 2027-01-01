@@ -25,6 +25,15 @@ spring:
       max-file-size: 15MB
       max-request-size: 15MB
 
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info
+  endpoint:
+    health:
+      show-details: when_authorized
+
 resolveai:
   jwt:
     secret: ${JWT_SECRET}

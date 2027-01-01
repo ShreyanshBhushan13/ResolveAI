@@ -71,10 +71,10 @@ export const api = {
     }),
   updateTicket: (id, payload) =>
     request(`/tickets/${id}`, { method: 'PATCH', body: JSON.stringify(payload) }),
-  addComment: (id, content, aiAssisted = false) =>
+  addComment: (id, content, aiAssisted = false, aiHelpful = null) =>
     request(`/tickets/${id}/comments`, {
       method: 'POST',
-      body: JSON.stringify({ content, aiAssisted }),
+      body: JSON.stringify({ content, aiAssisted, aiHelpful }),
     }),
   draftReply: (id) => request(`/tickets/${id}/draft-reply`, { method: 'POST' }),
   summarizeTicket: (id) => request(`/tickets/${id}/summarize`, { method: 'POST' }),

@@ -25,7 +25,8 @@ public class TicketDtos {
 
     public record AddCommentRequest(
             @NotBlank String content,
-            boolean aiAssisted
+            boolean aiAssisted,
+            Boolean aiHelpful
     ) {}
 
     public record CommentResponse(
@@ -34,6 +35,7 @@ public class TicketDtos {
             String authorRole,
             String content,
             boolean aiAssisted,
+            Boolean aiHelpful,
             Instant createdAt
     ) {}
 

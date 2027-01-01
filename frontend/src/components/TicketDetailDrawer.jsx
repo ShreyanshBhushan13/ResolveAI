@@ -87,7 +87,9 @@ export default function TicketDetailDrawer({ ticket, user, onClose, onUpdated })
     if (!content.trim()) return;
     setSendingReply(true);
     try {
-      const newComment = await api.addComment(ticket.id, content, aiAssisted);
+      const helpfulFlag =
+        aiAssisted && aiFeedback ? (aiFeedback === 'up' ? true : false) : null;
+      const newComment = await api.addComment(ticket.id, content, aiAssisted, helpfulFlag);
       let updated = {
         ...ticket,
         comments: [...(ticket.comments || []), newComment],

@@ -40,6 +40,8 @@ export default function DashboardOverview({
   const aiComments = allComments.filter((c) => c.aiAssisted).length;
   const aiShare =
     allComments.length > 0 ? Math.round((aiComments / allComments.length) * 100) : 0;
+  const ratedAiComments = allComments.filter((c) => c.aiHelpful !== null && c.aiHelpful !== undefined);
+  const helpfulAiComments = ratedAiComments.filter((c) => c.aiHelpful === true).length;
 
   const urgentCount = tickets.filter(
     (t) => t.priority === 'CRITICAL' || t.priority === 'HIGH'
@@ -230,6 +232,7 @@ export default function DashboardOverview({
           <div className="text-2xl font-semibold text-white">{aiShare}%</div>
           <div className="text-[11px] text-slate-400">
             {aiComments} of {allComments.length} total replies assisted by AI
+            {ratedAiComments.length > 0 && ` · ${helpfulAiComments}/${ratedAiComments.length} rated helpful`}
           </div>
           <div className="h-1.5 rounded-full bg-white/5 overflow-hidden">
             <div

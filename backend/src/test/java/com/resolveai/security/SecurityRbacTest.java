@@ -34,8 +34,12 @@ class SecurityRbacTest {
     @Autowired
     private PasswordEncoder passwordEncoder;
 
+    @Autowired
+    private com.resolveai.service.LoginAttemptService loginAttemptService;
+
     @BeforeEach
     void ensureDemoAccounts() {
+        loginAttemptService.clearAll();
         ensureUser("Aarav Mehta", "admin@resolveai.io", Role.ADMIN);
         ensureUser("Priya Sharma", "agent@resolveai.io", Role.AGENT);
         ensureUser("Rohan Verma", "user@resolveai.io", Role.USER);
@@ -161,5 +165,34 @@ class SecurityRbacTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(req)))
                 .andExpect(status().isForbidden());
+    }
+
+    @Test
+    void repeatedFailedLoginsAreThrottledWith429AndHealthHasRequestId() throws Exception {
+        String badBody = objectMapper.writeValueAsString(
+                java.util.Map.of("email", "user@resolveai.io", "password", "wrong-pass")
+        );
+
+        for (int i = 0; i < 5; i++) {
+            mockMvc.perform(post("/api/auth/login")
+                            .header("X-Forwarded-For", "203.0.113.10")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(badBody))
+                    .andExpect(status().isBadRequest());
+        }
+
+        // 6th attempt is throttled with 429 + Retry-After
+        mockMvc.perform(post("/api/auth/login")
+                        .header("X-Forwarded-For", "203.0.113.10")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(badBody))
+                .andExpect(status().isTooManyRequests())
+                .andExpect(header().exists("Retry-After"))
+                .andExpect(jsonPath("$.requestId").exists());
+
+        // Actuator health & X-Request-Id correlation header are available
+        mockMvc.perform(get("/actuator/health"))
+                .andExpect(status().isOk())
+                .andExpect(header().exists("X-Request-Id"));
     }
 }
